@@ -1,0 +1,38 @@
+import Link from "next/link";
+import { NewsletterForm } from "@/components/NewsletterForm";
+
+export function Footer() {
+  return (
+    <footer className="mt-auto border-t border-line bg-[#efe8db]">
+      <div className="mx-auto grid max-w-6xl gap-8 px-4 py-10 md:grid-cols-[1.2fr_1fr]">
+        <div>
+          <p className="serif text-2xl">Flip Deal Desk</p>
+          <p className="mt-2 max-w-md text-sm leading-6 text-muted">
+            Real, sourced fix-and-flip figures. Lender terms change often; treat
+            advertised rates as starting points, not quotes.
+          </p>
+          <div className="mt-4 flex flex-wrap gap-3 text-sm">
+            <Link href="/rehab-costs" className="underline-offset-2 hover:underline">
+              Rehab costs
+            </Link>
+            <Link href="/lenders" className="underline-offset-2 hover:underline">
+              Lenders
+            </Link>
+            <Link href="/flips" className="underline-offset-2 hover:underline">
+              Flip breakdowns
+            </Link>
+            <Link href="/submit" className="underline-offset-2 hover:underline">
+              Submit a figure
+            </Link>
+          </div>
+        </div>
+        <div>
+          <p className="text-sm font-semibold">Tuesday newsletter</p>
+          <div className="mt-3">
+            <NewsletterForm source="footer" compact />
+          </div>
+        </div>
+      </div>
+    </footer>
+  );
+}
