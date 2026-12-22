@@ -1,0 +1,1987 @@
+{
+  "business": "Flip Deal Desk",
+  "compiledAt": "2026-12-21",
+  "notes": "All figures are copied from the cited public sources. Nothing is estimated except grossProfit for six Q1 2026 metros, which is median resale minus median purchase (ATTOM's own definition) and is flagged with grossProfitBasis. Metro figures come from different ATTOM quarters where noted in reportPeriod, because ATTOM's public Q3 2026 releases only break out some metros. Gross profit and gross ROI are before renovation, holding, financing and selling costs, which ATTOM says typically run 20% to 33% of after-repair value.",
+  "nationalBenchmark": {
+    "reportPeriod": "Q3 2026",
+    "medianPurchasePrice": 282500,
+    "medianResalePrice": 327089,
+    "grossProfit": 44589,
+    "grossRoiPct": 15.8,
+    "flipRatePct": 6.5,
+    "homesFlipped": 76988,
+    "avgDaysToFlip": 151,
+    "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/q3-2026-home-flipping-report/"
+  },
+  "cities": [
+    {
+      "id": "pittsburgh-pa",
+      "city": "Pittsburgh",
+      "state": "PA",
+      "metroName": "Pittsburgh, PA metro",
+      "grossProfit": null,
+      "grossRoiPct": 72.8,
+      "medianPurchasePrice": null,
+      "medianResalePrice": null,
+      "flipRatePct": null,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/q3-2026-home-flipping-report/",
+      "notes": "Highest typical gross return among metros with 1M+ people in Q3 2026."
+    },
+    {
+      "id": "buffalo-ny",
+      "city": "Buffalo",
+      "state": "NY",
+      "metroName": "Buffalo-Cheektowaga, NY metro",
+      "grossProfit": null,
+      "grossRoiPct": 72.4,
+      "medianPurchasePrice": null,
+      "medianResalePrice": null,
+      "flipRatePct": 4.2,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/q3-2026-home-flipping-report/",
+      "notes": "Second-highest large-metro return; also among the lowest large-metro flipping rates (4.2%)."
+    },
+    {
+      "id": "baltimore-md",
+      "city": "Baltimore",
+      "state": "MD",
+      "metroName": "Baltimore-Columbia-Towson, MD metro",
+      "grossProfit": null,
+      "grossRoiPct": 66.6,
+      "medianPurchasePrice": 210000,
+      "medianResalePrice": null,
+      "flipRatePct": null,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/figuresfriday/top-10-metros-with-the-largest-annual-increases-in-home-flipping-roi/",
+      "grossRoiPctPriorYear": 58.8,
+      "priorYearPeriod": "Q3 2025",
+      "largeMetroSourceUrl": "https://www.attomdata.com/news/market-trends/flipping/q3-2026-home-flipping-report/",
+      "notes": "Also listed by ATTOM's Q3 2026 report as the 3rd-highest large-metro return (66.6%)."
+    },
+    {
+      "id": "virginia-beach-va",
+      "city": "Virginia Beach",
+      "state": "VA",
+      "metroName": "Virginia Beach-Norfolk-Newport News, VA-NC metro",
+      "grossProfit": null,
+      "grossRoiPct": 64.2,
+      "medianPurchasePrice": null,
+      "medianResalePrice": null,
+      "flipRatePct": null,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/q3-2026-home-flipping-report/"
+    },
+    {
+      "id": "youngstown-oh",
+      "city": "Youngstown",
+      "state": "OH",
+      "metroName": "Youngstown-Warren-Boardman, OH-PA metro",
+      "grossProfit": null,
+      "grossRoiPct": 59.1,
+      "medianPurchasePrice": 111995,
+      "medianResalePrice": null,
+      "flipRatePct": null,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/figuresfriday/top-10-metros-with-the-largest-annual-increases-in-home-flipping-roi/",
+      "grossRoiPctPriorYear": 48.4,
+      "priorYearPeriod": "Q3 2025"
+    },
+    {
+      "id": "philadelphia-pa",
+      "city": "Philadelphia",
+      "state": "PA",
+      "metroName": "Philadelphia-Camden-Wilmington, PA-NJ-DE-MD metro",
+      "grossProfit": null,
+      "grossRoiPct": 58.0,
+      "medianPurchasePrice": null,
+      "medianResalePrice": null,
+      "flipRatePct": null,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/q3-2026-home-flipping-report/"
+    },
+    {
+      "id": "dayton-oh",
+      "city": "Dayton",
+      "state": "OH",
+      "metroName": "Dayton-Kettering, OH metro",
+      "grossProfit": null,
+      "grossRoiPct": 56.5,
+      "medianPurchasePrice": 140500,
+      "medianResalePrice": null,
+      "flipRatePct": 9.8,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/figuresfriday/top-10-metros-with-the-largest-annual-increases-in-home-flipping-roi/",
+      "grossRoiPctPriorYear": 41.6,
+      "priorYearPeriod": "Q3 2025",
+      "flipRateSourceUrl": "https://www.attomdata.com/news/market-trends/flipping/q3-2026-home-flipping-report/",
+      "notes": "Largest annual ROI increase of any metro in Q3 2026; flipping rate 9.8% (5th highest of all metros analyzed)."
+    },
+    {
+      "id": "louisville-ky",
+      "city": "Louisville",
+      "state": "KY",
+      "metroName": "Louisville/Jefferson County, KY-IN metro",
+      "grossProfit": null,
+      "grossRoiPct": 46.9,
+      "medianPurchasePrice": 160000,
+      "medianResalePrice": null,
+      "flipRatePct": null,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/figuresfriday/top-10-metros-with-the-largest-annual-increases-in-home-flipping-roi/",
+      "grossRoiPctPriorYear": 37.1,
+      "priorYearPeriod": "Q3 2025"
+    },
+    {
+      "id": "toledo-oh",
+      "city": "Toledo",
+      "state": "OH",
+      "metroName": "Toledo, OH metro",
+      "grossProfit": null,
+      "grossRoiPct": 40.9,
+      "medianPurchasePrice": 110000,
+      "medianResalePrice": null,
+      "flipRatePct": null,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/figuresfriday/top-10-metros-with-the-largest-annual-increases-in-home-flipping-roi/",
+      "grossRoiPctPriorYear": 34.1,
+      "priorYearPeriod": "Q3 2025"
+    },
+    {
+      "id": "lakeland-fl",
+      "city": "Lakeland",
+      "state": "FL",
+      "metroName": "Lakeland-Winter Haven, FL metro",
+      "grossProfit": null,
+      "grossRoiPct": 40.0,
+      "medianPurchasePrice": 190000,
+      "medianResalePrice": null,
+      "flipRatePct": null,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/figuresfriday/top-10-metros-with-the-largest-annual-increases-in-home-flipping-roi/",
+      "grossRoiPctPriorYear": 34.0,
+      "priorYearPeriod": "Q3 2025"
+    },
+    {
+      "id": "canton-oh",
+      "city": "Canton",
+      "state": "OH",
+      "metroName": "Canton-Massillon, OH metro",
+      "grossProfit": null,
+      "grossRoiPct": 33.0,
+      "medianPurchasePrice": 153350,
+      "medianResalePrice": null,
+      "flipRatePct": 10.0,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/figuresfriday/top-10-metros-with-the-largest-annual-increases-in-home-flipping-roi/",
+      "grossRoiPctPriorYear": 28.4,
+      "priorYearPeriod": "Q3 2025",
+      "flipRateSourceUrl": "https://www.attomdata.com/news/market-trends/flipping/q3-2026-home-flipping-report/"
+    },
+    {
+      "id": "miami-fl",
+      "city": "Miami",
+      "state": "FL",
+      "metroName": "Miami-Fort Lauderdale-Pompano Beach, FL metro",
+      "grossProfit": null,
+      "grossRoiPct": 32.7,
+      "medianPurchasePrice": 392000,
+      "medianResalePrice": null,
+      "flipRatePct": null,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/figuresfriday/top-10-metros-with-the-largest-annual-increases-in-home-flipping-roi/",
+      "grossRoiPctPriorYear": 27.9,
+      "priorYearPeriod": "Q3 2025"
+    },
+    {
+      "id": "columbus-oh",
+      "city": "Columbus",
+      "state": "OH",
+      "metroName": "Columbus, OH metro",
+      "grossProfit": null,
+      "grossRoiPct": 29.8,
+      "medianPurchasePrice": 211887,
+      "medianResalePrice": null,
+      "flipRatePct": null,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/figuresfriday/top-10-metros-with-the-largest-annual-increases-in-home-flipping-roi/",
+      "grossRoiPctPriorYear": 20.4,
+      "priorYearPeriod": "Q3 2025"
+    },
+    {
+      "id": "honolulu-hi",
+      "city": "Honolulu",
+      "state": "HI",
+      "metroName": "Urban Honolulu, HI metro",
+      "grossProfit": null,
+      "grossRoiPct": 7.1,
+      "medianPurchasePrice": null,
+      "medianResalePrice": null,
+      "flipRatePct": null,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/q3-2026-home-flipping-report/"
+    },
+    {
+      "id": "fayetteville-ar",
+      "city": "Fayetteville",
+      "state": "AR",
+      "metroName": "Fayetteville-Springdale-Rogers, AR metro",
+      "grossProfit": null,
+      "grossRoiPct": 6.3,
+      "medianPurchasePrice": 300000,
+      "medianResalePrice": null,
+      "flipRatePct": null,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/figuresfriday/top-10-metros-with-the-largest-annual-increases-in-home-flipping-roi/",
+      "grossRoiPctPriorYear": -0.03,
+      "priorYearPeriod": "Q3 2025"
+    },
+    {
+      "id": "portland-or",
+      "city": "Portland",
+      "state": "OR",
+      "metroName": "Portland-Vancouver-Hillsboro, OR-WA metro",
+      "grossProfit": null,
+      "grossRoiPct": 6.1,
+      "medianPurchasePrice": null,
+      "medianResalePrice": null,
+      "flipRatePct": null,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/q3-2026-home-flipping-report/"
+    },
+    {
+      "id": "sacramento-ca",
+      "city": "Sacramento",
+      "state": "CA",
+      "metroName": "Sacramento-Roseville-Folsom, CA metro",
+      "grossProfit": null,
+      "grossRoiPct": 5.6,
+      "medianPurchasePrice": null,
+      "medianResalePrice": null,
+      "flipRatePct": null,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/q3-2026-home-flipping-report/"
+    },
+    {
+      "id": "boston-ma",
+      "city": "Boston",
+      "state": "MA",
+      "metroName": "Boston-Cambridge-Newton, MA-NH metro",
+      "grossProfit": null,
+      "grossRoiPct": 3.2,
+      "medianPurchasePrice": null,
+      "medianResalePrice": null,
+      "flipRatePct": 3.8,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/q3-2026-home-flipping-report/"
+    },
+    {
+      "id": "salt-lake-city-ut",
+      "city": "Salt Lake City",
+      "state": "UT",
+      "metroName": "Salt Lake City, UT metro",
+      "grossProfit": null,
+      "grossRoiPct": 1.8,
+      "medianPurchasePrice": null,
+      "medianResalePrice": null,
+      "flipRatePct": null,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/q3-2026-home-flipping-report/",
+      "notes": "Lowest typical gross return among metros with 1M+ people in Q3 2026."
+    },
+    {
+      "id": "atlanta-ga",
+      "city": "Atlanta",
+      "state": "GA",
+      "metroName": "Atlanta-Sandy Springs-Alpharetta, GA metro",
+      "grossProfit": null,
+      "grossRoiPct": null,
+      "medianPurchasePrice": null,
+      "medianResalePrice": null,
+      "flipRatePct": 10.0,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/q3-2026-home-flipping-report/",
+      "notes": "3rd-highest flipping rate of all metros analyzed in Q3 2026. ATTOM published this metro's flipping rate for Q3 2026 but not its gross ROI."
+    },
+    {
+      "id": "las-vegas-nv",
+      "city": "Las Vegas",
+      "state": "NV",
+      "metroName": "Las Vegas-Henderson-Paradise, NV metro",
+      "grossProfit": null,
+      "grossRoiPct": null,
+      "medianPurchasePrice": null,
+      "medianResalePrice": null,
+      "flipRatePct": 9.3,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/q3-2026-home-flipping-report/",
+      "notes": "ATTOM published this metro's flipping rate for Q3 2026 but not its gross ROI."
+    },
+    {
+      "id": "birmingham-al",
+      "city": "Birmingham",
+      "state": "AL",
+      "metroName": "Birmingham-Hoover, AL metro",
+      "grossProfit": null,
+      "grossRoiPct": null,
+      "medianPurchasePrice": null,
+      "medianResalePrice": null,
+      "flipRatePct": 9.3,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/q3-2026-home-flipping-report/",
+      "notes": "ATTOM published this metro's flipping rate for Q3 2026 but not its gross ROI."
+    },
+    {
+      "id": "phoenix-az",
+      "city": "Phoenix",
+      "state": "AZ",
+      "metroName": "Phoenix-Mesa-Chandler, AZ metro",
+      "grossProfit": null,
+      "grossRoiPct": null,
+      "medianPurchasePrice": null,
+      "medianResalePrice": null,
+      "flipRatePct": 9.1,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/q3-2026-home-flipping-report/",
+      "notes": "ATTOM published this metro's flipping rate for Q3 2026 but not its gross ROI."
+    },
+    {
+      "id": "seattle-wa",
+      "city": "Seattle",
+      "state": "WA",
+      "metroName": "Seattle-Tacoma-Bellevue, WA metro",
+      "grossProfit": null,
+      "grossRoiPct": null,
+      "medianPurchasePrice": null,
+      "medianResalePrice": null,
+      "flipRatePct": 3.5,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/q3-2026-home-flipping-report/",
+      "notes": "Lowest flipping rate among metros with 1M+ people in Q3 2026. ATTOM published this metro's flipping rate for Q3 2026 but not its gross ROI."
+    },
+    {
+      "id": "columbus-ga",
+      "city": "Columbus",
+      "state": "GA",
+      "metroName": "Columbus, GA-AL metro",
+      "grossProfit": null,
+      "grossRoiPct": null,
+      "medianPurchasePrice": null,
+      "medianResalePrice": null,
+      "flipRatePct": 11.4,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/q3-2026-home-flipping-report/",
+      "notes": "Highest flipping rate of all metros analyzed in Q3 2026. ATTOM published this metro's flipping rate for Q3 2026 but not its gross ROI."
+    },
+    {
+      "id": "fayetteville-nc",
+      "city": "Fayetteville",
+      "state": "NC",
+      "metroName": "Fayetteville, NC metro",
+      "grossProfit": null,
+      "grossRoiPct": null,
+      "medianPurchasePrice": null,
+      "medianResalePrice": null,
+      "flipRatePct": 10.8,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/q3-2026-home-flipping-report/",
+      "notes": "ATTOM published this metro's flipping rate for Q3 2026 but not its gross ROI."
+    },
+    {
+      "id": "new-orleans-la",
+      "city": "New Orleans",
+      "state": "LA",
+      "metroName": "New Orleans-Metairie, LA metro",
+      "grossProfit": null,
+      "grossRoiPct": 75.0,
+      "medianPurchasePrice": null,
+      "medianResalePrice": null,
+      "flipRatePct": null,
+      "reportPeriod": "Q2 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/home-flipping-profits-continue-gradual-two-year-decline/",
+      "notes": "3rd-highest large-metro margin in Q2 2026."
+    },
+    {
+      "id": "dallas-tx",
+      "city": "Dallas",
+      "state": "TX",
+      "metroName": "Dallas-Fort Worth-Arlington, TX metro",
+      "grossProfit": null,
+      "grossRoiPct": 1.8,
+      "medianPurchasePrice": null,
+      "medianResalePrice": null,
+      "flipRatePct": 9.4,
+      "reportPeriod": "Q2 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/home-flipping-profits-continue-gradual-two-year-decline/",
+      "notes": "Texas metros are excluded from ATTOM's Q3 2026 metro rankings (non-disclosure state), so Q2 2026 is used."
+    },
+    {
+      "id": "houston-tx",
+      "city": "Houston",
+      "state": "TX",
+      "metroName": "Houston-The Woodlands-Sugar Land, TX metro",
+      "grossProfit": null,
+      "grossRoiPct": 3.7,
+      "medianPurchasePrice": null,
+      "medianResalePrice": null,
+      "flipRatePct": null,
+      "reportPeriod": "Q2 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/home-flipping-profits-continue-gradual-two-year-decline/"
+    },
+    {
+      "id": "austin-tx",
+      "city": "Austin",
+      "state": "TX",
+      "metroName": "Austin-Round Rock-Georgetown, TX metro",
+      "grossProfit": null,
+      "grossRoiPct": 2.8,
+      "medianPurchasePrice": null,
+      "medianResalePrice": null,
+      "flipRatePct": null,
+      "reportPeriod": "Q2 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/home-flipping-profits-continue-gradual-two-year-decline/"
+    },
+    {
+      "id": "san-antonio-tx",
+      "city": "San Antonio",
+      "state": "TX",
+      "metroName": "San Antonio-New Braunfels, TX metro",
+      "grossProfit": null,
+      "grossRoiPct": -0.3,
+      "medianPurchasePrice": null,
+      "medianResalePrice": null,
+      "flipRatePct": null,
+      "reportPeriod": "Q2 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/home-flipping-profits-continue-gradual-two-year-decline/",
+      "notes": "Typical flipped home posted a loss before renovation costs."
+    },
+    {
+      "id": "cleveland-oh",
+      "city": "Cleveland",
+      "state": "OH",
+      "metroName": "Cleveland-Elyria, OH metro",
+      "grossProfit": null,
+      "grossRoiPct": null,
+      "medianPurchasePrice": null,
+      "medianResalePrice": null,
+      "flipRatePct": 10.4,
+      "reportPeriod": "Q2 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/home-flipping-profits-continue-gradual-two-year-decline/",
+      "notes": "Highest flipping rate among metros with 1M+ people in Q2 2026. ATTOM did not publish Cleveland's gross ROI."
+    },
+    {
+      "id": "memphis-tn",
+      "city": "Memphis",
+      "state": "TN",
+      "metroName": "Memphis, TN-MS-AR metro",
+      "grossProfit": null,
+      "grossRoiPct": null,
+      "medianPurchasePrice": null,
+      "medianResalePrice": null,
+      "flipRatePct": 9.5,
+      "reportPeriod": "Q2 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/home-flipping-profits-continue-gradual-two-year-decline/",
+      "earlierPeriod": {
+        "reportPeriod": "Q3 2025",
+        "grossRoiPct": 75.0,
+        "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/q3-2025-home-flipping-report/",
+        "note": "Among metros over 1M, after Pittsburgh and Buffalo, Memphis had one of the highest typical flipping profit margins (75%) in Q3 2025."
+      },
+      "notes": "ATTOM did not publish Memphis's gross ROI in 2026 releases; see earlierPeriod for Q3 2025 ROI."
+    },
+    {
+      "id": "spartanburg-sc",
+      "city": "Spartanburg",
+      "state": "SC",
+      "metroName": "Spartanburg, SC metro",
+      "grossProfit": null,
+      "grossRoiPct": 73.2,
+      "medianPurchasePrice": 136000,
+      "medianResalePrice": null,
+      "flipRatePct": null,
+      "reportPeriod": "Q2 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/figuresfriday/top-10-metros-with-the-largest-increases-in-home-flipping-roi/",
+      "grossRoiPctPriorYear": 20.2,
+      "priorYearPeriod": "Q2 2025"
+    },
+    {
+      "id": "evansville-in",
+      "city": "Evansville",
+      "state": "IN",
+      "metroName": "Evansville, IN-KY metro",
+      "grossProfit": null,
+      "grossRoiPct": 72.2,
+      "medianPurchasePrice": 120750,
+      "medianResalePrice": null,
+      "flipRatePct": null,
+      "reportPeriod": "Q2 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/figuresfriday/top-10-metros-with-the-largest-increases-in-home-flipping-roi/",
+      "grossRoiPctPriorYear": 24.9,
+      "priorYearPeriod": "Q2 2025"
+    },
+    {
+      "id": "flint-mi",
+      "city": "Flint",
+      "state": "MI",
+      "metroName": "Flint, MI metro",
+      "grossProfit": null,
+      "grossRoiPct": 108.1,
+      "medianPurchasePrice": 71000,
+      "medianResalePrice": null,
+      "flipRatePct": null,
+      "reportPeriod": "Q2 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/figuresfriday/top-10-metros-with-the-largest-increases-in-home-flipping-roi/",
+      "grossRoiPctPriorYear": 86.7,
+      "priorYearPeriod": "Q2 2025"
+    },
+    {
+      "id": "macon-ga",
+      "city": "Macon",
+      "state": "GA",
+      "metroName": "Macon-Bibb County, GA metro",
+      "grossProfit": null,
+      "grossRoiPct": 47.2,
+      "medianPurchasePrice": 98500,
+      "medianResalePrice": null,
+      "flipRatePct": null,
+      "reportPeriod": "Q2 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/figuresfriday/top-10-metros-with-the-largest-increases-in-home-flipping-roi/",
+      "grossRoiPctPriorYear": 24.9,
+      "priorYearPeriod": "Q2 2025"
+    },
+    {
+      "id": "ann-arbor-mi",
+      "city": "Ann Arbor",
+      "state": "MI",
+      "metroName": "Ann Arbor, MI metro",
+      "grossProfit": null,
+      "grossRoiPct": 38.7,
+      "medianPurchasePrice": 270384,
+      "medianResalePrice": null,
+      "flipRatePct": null,
+      "reportPeriod": "Q2 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/figuresfriday/top-10-metros-with-the-largest-increases-in-home-flipping-roi/",
+      "grossRoiPctPriorYear": 23.8,
+      "priorYearPeriod": "Q2 2025"
+    },
+    {
+      "id": "scranton-pa",
+      "city": "Scranton",
+      "state": "PA",
+      "metroName": "Scranton--Wilkes-Barre, PA metro",
+      "grossProfit": 77383,
+      "grossRoiPct": 83.6,
+      "medianPurchasePrice": 92617,
+      "medianResalePrice": 170000,
+      "flipRatePct": null,
+      "reportPeriod": "Q1 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/figuresfriday/top-10-metros-with-highest-home-flipping-profit-margins-in-q1-2026/",
+      "grossProfitBasis": "Calculated as median resale price minus median purchase price, which is ATTOM's stated definition of typical gross flipping profit. ATTOM did not print the dollar profit for this metro."
+    },
+    {
+      "id": "reading-pa",
+      "city": "Reading",
+      "state": "PA",
+      "metroName": "Reading, PA metro",
+      "grossProfit": 139000,
+      "grossRoiPct": 95.9,
+      "medianPurchasePrice": 145000,
+      "medianResalePrice": 284000,
+      "flipRatePct": null,
+      "reportPeriod": "Q1 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/figuresfriday/top-10-metros-with-highest-home-flipping-profit-margins-in-q1-2026/",
+      "grossProfitBasis": "Calculated as median resale price minus median purchase price, which is ATTOM's stated definition of typical gross flipping profit. ATTOM did not print the dollar profit for this metro."
+    },
+    {
+      "id": "lancaster-pa",
+      "city": "Lancaster",
+      "state": "PA",
+      "metroName": "Lancaster, PA metro",
+      "grossProfit": 158475,
+      "grossRoiPct": 89.9,
+      "medianPurchasePrice": 176250,
+      "medianResalePrice": 334725,
+      "flipRatePct": null,
+      "reportPeriod": "Q1 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/figuresfriday/top-10-metros-with-highest-home-flipping-profit-margins-in-q1-2026/",
+      "grossProfitBasis": "Calculated as median resale price minus median purchase price, which is ATTOM's stated definition of typical gross flipping profit. ATTOM did not print the dollar profit for this metro."
+    },
+    {
+      "id": "peoria-il",
+      "city": "Peoria",
+      "state": "IL",
+      "metroName": "Peoria, IL metro",
+      "grossProfit": 62500,
+      "grossRoiPct": 78.1,
+      "medianPurchasePrice": 80000,
+      "medianResalePrice": 142500,
+      "flipRatePct": null,
+      "reportPeriod": "Q1 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/figuresfriday/top-10-metros-with-highest-home-flipping-profit-margins-in-q1-2026/",
+      "grossProfitBasis": "Calculated as median resale price minus median purchase price, which is ATTOM's stated definition of typical gross flipping profit. ATTOM did not print the dollar profit for this metro."
+    },
+    {
+      "id": "shreveport-la",
+      "city": "Shreveport",
+      "state": "LA",
+      "metroName": "Shreveport-Bossier City, LA metro",
+      "grossProfit": 92785,
+      "grossRoiPct": 104.1,
+      "medianPurchasePrice": 89165,
+      "medianResalePrice": 181950,
+      "flipRatePct": null,
+      "reportPeriod": "Q1 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/figuresfriday/top-10-metros-with-highest-home-flipping-profit-margins-in-q1-2026/",
+      "grossProfitBasis": "Calculated as median resale price minus median purchase price, which is ATTOM's stated definition of typical gross flipping profit. ATTOM did not print the dollar profit for this metro."
+    },
+    {
+      "id": "pensacola-fl",
+      "city": "Pensacola",
+      "state": "FL",
+      "metroName": "Pensacola-Ferry Pass-Brent, FL metro",
+      "grossProfit": 116450,
+      "grossRoiPct": 85.3,
+      "medianPurchasePrice": 136500,
+      "medianResalePrice": 252950,
+      "flipRatePct": null,
+      "reportPeriod": "Q1 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/figuresfriday/top-10-metros-with-highest-home-flipping-profit-margins-in-q1-2026/",
+      "grossProfitBasis": "Calculated as median resale price minus median purchase price, which is ATTOM's stated definition of typical gross flipping profit. ATTOM did not print the dollar profit for this metro."
+    }
+  ],
+  "states": [
+    {
+      "state": "Georgia",
+      "rankByFlipRate": 1,
+      "flips": 3979,
+      "flipRatePct": 9.5,
+      "grossProfit": 52500,
+      "grossRoiPct": 22.1,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/home-flipping-trends-by-state/"
+    },
+    {
+      "state": "Arizona",
+      "rankByFlipRate": 2,
+      "flips": 2857,
+      "flipRatePct": 8.6,
+      "grossProfit": 28002,
+      "grossRoiPct": 7.3,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/home-flipping-trends-by-state/"
+    },
+    {
+      "state": "Nevada",
+      "rankByFlipRate": 3,
+      "flips": 1217,
+      "flipRatePct": 8.6,
+      "grossProfit": 45000,
+      "grossRoiPct": 11.3,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/home-flipping-trends-by-state/"
+    },
+    {
+      "state": "Ohio",
+      "rankByFlipRate": 4,
+      "flips": 3655,
+      "flipRatePct": 8.5,
+      "grossProfit": 61203,
+      "grossRoiPct": 38.5,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/home-flipping-trends-by-state/"
+    },
+    {
+      "state": "Alabama",
+      "rankByFlipRate": 5,
+      "flips": 1911,
+      "flipRatePct": 8.2,
+      "grossProfit": 56500,
+      "grossRoiPct": 44.0,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/home-flipping-trends-by-state/"
+    },
+    {
+      "state": "Texas",
+      "rankByFlipRate": 6,
+      "flips": 8727,
+      "flipRatePct": 8.1,
+      "grossProfit": 1056,
+      "grossRoiPct": 0.4,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/home-flipping-trends-by-state/"
+    },
+    {
+      "state": "Tennessee",
+      "rankByFlipRate": 7,
+      "flips": 1935,
+      "flipRatePct": 7.8,
+      "grossProfit": 85000,
+      "grossRoiPct": 42.5,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/home-flipping-trends-by-state/"
+    },
+    {
+      "state": "South Carolina",
+      "rankByFlipRate": 8,
+      "flips": 1724,
+      "flipRatePct": 7.5,
+      "grossProfit": 30000,
+      "grossRoiPct": 12.0,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/home-flipping-trends-by-state/"
+    },
+    {
+      "state": "Missouri",
+      "rankByFlipRate": 9,
+      "flips": 2080,
+      "flipRatePct": 7.4,
+      "grossProfit": 18898,
+      "grossRoiPct": 8.3,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/home-flipping-trends-by-state/"
+    },
+    {
+      "state": "Utah",
+      "rankByFlipRate": 10,
+      "flips": 1057,
+      "flipRatePct": 7.2,
+      "grossProfit": 12303,
+      "grossRoiPct": 2.4,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/home-flipping-trends-by-state/"
+    },
+    {
+      "state": "Florida",
+      "rankByFlipRate": 11,
+      "flips": 7447,
+      "flipRatePct": 6.9,
+      "grossProfit": 62500,
+      "grossRoiPct": 22.7,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/home-flipping-trends-by-state/"
+    },
+    {
+      "state": "Oklahoma",
+      "rankByFlipRate": 12,
+      "flips": 989,
+      "flipRatePct": 6.9,
+      "grossProfit": 45000,
+      "grossRoiPct": 29.0,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/home-flipping-trends-by-state/"
+    },
+    {
+      "state": "Indiana",
+      "rankByFlipRate": 13,
+      "flips": 1679,
+      "flipRatePct": 6.8,
+      "grossProfit": 45578,
+      "grossRoiPct": 25.8,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/home-flipping-trends-by-state/"
+    },
+    {
+      "state": "North Carolina",
+      "rankByFlipRate": 14,
+      "flips": 2762,
+      "flipRatePct": 6.8,
+      "grossProfit": 35047,
+      "grossRoiPct": 14.0,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/home-flipping-trends-by-state/"
+    },
+    {
+      "state": "California",
+      "rankByFlipRate": 15,
+      "flips": 8765,
+      "flipRatePct": 6.7,
+      "grossProfit": 60000,
+      "grossRoiPct": 8.4,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/home-flipping-trends-by-state/"
+    },
+    {
+      "state": "Arkansas",
+      "rankByFlipRate": 16,
+      "flips": 740,
+      "flipRatePct": 6.6,
+      "grossProfit": 50300,
+      "grossRoiPct": 33.0,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/home-flipping-trends-by-state/"
+    },
+    {
+      "state": "Colorado",
+      "rankByFlipRate": 17,
+      "flips": 1627,
+      "flipRatePct": 6.5,
+      "grossProfit": 53828,
+      "grossRoiPct": 12.2,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/home-flipping-trends-by-state/"
+    },
+    {
+      "state": "Kentucky",
+      "rankByFlipRate": 18,
+      "flips": 1039,
+      "flipRatePct": 6.3,
+      "grossProfit": 71892,
+      "grossRoiPct": 45.5,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/home-flipping-trends-by-state/"
+    },
+    {
+      "state": "Wisconsin",
+      "rankByFlipRate": 19,
+      "flips": 995,
+      "flipRatePct": 6.0,
+      "grossProfit": 70000,
+      "grossRoiPct": 31.8,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/home-flipping-trends-by-state/"
+    },
+    {
+      "state": "Maryland",
+      "rankByFlipRate": 20,
+      "flips": 1153,
+      "flipRatePct": 5.7,
+      "grossProfit": 123570,
+      "grossRoiPct": 48.2,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/home-flipping-trends-by-state/"
+    },
+    {
+      "state": "Virginia",
+      "rankByFlipRate": 21,
+      "flips": 1670,
+      "flipRatePct": 5.7,
+      "grossProfit": 100000,
+      "grossRoiPct": 39.2,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/home-flipping-trends-by-state/"
+    },
+    {
+      "state": "Michigan",
+      "rankByFlipRate": 22,
+      "flips": 1943,
+      "flipRatePct": 5.5,
+      "grossProfit": 75250,
+      "grossRoiPct": 47.7,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/home-flipping-trends-by-state/"
+    },
+    {
+      "state": "Oregon",
+      "rankByFlipRate": 23,
+      "flips": 971,
+      "flipRatePct": 5.3,
+      "grossProfit": 16500,
+      "grossRoiPct": 3.6,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/home-flipping-trends-by-state/"
+    },
+    {
+      "state": "Minnesota",
+      "rankByFlipRate": 24,
+      "flips": 1285,
+      "flipRatePct": 5.3,
+      "grossProfit": 46929,
+      "grossRoiPct": 18.0,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/home-flipping-trends-by-state/"
+    },
+    {
+      "state": "Illinois",
+      "rankByFlipRate": 25,
+      "flips": 2443,
+      "flipRatePct": 5.3,
+      "grossProfit": 87170,
+      "grossRoiPct": 43.2,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/home-flipping-trends-by-state/"
+    },
+    {
+      "state": "New Jersey",
+      "rankByFlipRate": 26,
+      "flips": 1486,
+      "flipRatePct": 5.1,
+      "grossProfit": 149500,
+      "grossRoiPct": 44.0,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/home-flipping-trends-by-state/"
+    },
+    {
+      "state": "Pennsylvania",
+      "rankByFlipRate": 27,
+      "flips": 2158,
+      "flipRatePct": 5.0,
+      "grossProfit": 105314,
+      "grossRoiPct": 63.8,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/home-flipping-trends-by-state/"
+    },
+    {
+      "state": "Iowa",
+      "rankByFlipRate": 28,
+      "flips": 642,
+      "flipRatePct": 4.5,
+      "grossProfit": 45000,
+      "grossRoiPct": 30.0,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/home-flipping-trends-by-state/"
+    },
+    {
+      "state": "New York",
+      "rankByFlipRate": 29,
+      "flips": 1923,
+      "flipRatePct": 4.4,
+      "grossProfit": 104250,
+      "grossRoiPct": 27.1,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/home-flipping-trends-by-state/"
+    },
+    {
+      "state": "Washington",
+      "rankByFlipRate": 30,
+      "flips": 783,
+      "flipRatePct": 3.5,
+      "grossProfit": 88776,
+      "grossRoiPct": 19.8,
+      "reportPeriod": "Q3 2026",
+      "sourceUrl": "https://www.attomdata.com/news/market-trends/flipping/home-flipping-trends-by-state/"
+    }
+  ],
+  "neighborhoodsByCity": {
+    "pittsburgh-pa": {
+      "city": "Pittsburgh",
+      "state": "PA",
+      "neighborhoods": [
+        {
+          "name": "Carrick",
+          "zipCodes": [
+            "15210"
+          ],
+          "typicalHomePrice": 145000,
+          "typicalHomePriceBasis": "DealScanner trailing-12-month median sold price for the neighborhood (data updated Dec 22, 2026)",
+          "flipAppeal": "South Hills neighborhood named for steady cash-buyer interest, with single-family homes that have renovation potential. Median sold $145,000 vs median ARV $183,256 (89 sales), a modest gap before rehab costs.",
+          "relativeRank": "Steady",
+          "zillowSearchUrl": "https://www.zillow.com/homes/for_sale/15210_rb/",
+          "redfinSearchUrl": "https://www.redfin.com/zipcode/15210",
+          "sourceUrl": "https://www.dealscanner.io/invest/carrick",
+          "redfinZipMedianSalePrice": {
+            "medianSalePrice": 125935,
+            "period": "Nov 2026",
+            "yoyChangePct": -8.4,
+            "homeTypes": "All home types",
+            "sourceUrl": "https://www.redfin.com/zipcode/15210"
+          },
+          "medianArv": 183256,
+          "salesTrailing12Mo": 89,
+          "appealSourceUrls": [
+            "https://we-buy-property.net/blog/pittsburgh-neighborhoods-cash-buyers-active-2026/",
+            "https://www.dealscanner.io/invest/carrick"
+          ]
+        },
+        {
+          "name": "Overbrook",
+          "zipCodes": [
+            "15234"
+          ],
+          "typicalHomePrice": 182400,
+          "typicalHomePriceBasis": "DealScanner trailing-12-month median sold price for the neighborhood (data updated Dec 22, 2026)",
+          "flipAppeal": "South Hills neighborhood named alongside Carrick for consistent cash-buyer interest and value-add single-family homes. Median sold $182,400 vs median ARV $210,466 (32 sales).",
+          "relativeRank": "Steady",
+          "zillowSearchUrl": "https://www.zillow.com/homes/for_sale/15234_rb/",
+          "redfinSearchUrl": "https://www.redfin.com/zipcode/15234",
+          "sourceUrl": "https://www.dealscanner.io/invest/overbrook",
+          "medianArv": 210466,
+          "salesTrailing12Mo": 32,
+          "appealSourceUrls": [
+            "https://we-buy-property.net/blog/pittsburgh-neighborhoods-cash-buyers-active-2026/",
+            "https://www.dealscanner.io/invest/overbrook"
+          ],
+          "redfinZipMedianSalePrice": {
+            "medianSalePrice": 248372,
+            "period": "Nov 2026",
+            "yoyChangePct": 15.5,
+            "homeTypes": "All home types",
+            "sourceUrl": "https://www.redfin.com/zipcode/15234"
+          }
+        },
+        {
+          "name": "Brookline",
+          "zipCodes": [
+            "15226"
+          ],
+          "typicalHomePrice": 219000,
+          "typicalHomePriceBasis": "DealScanner trailing-12-month median sold price for the neighborhood (data updated Dec 22, 2026)",
+          "flipAppeal": "Established South Hills neighborhood. Median sold $219,000 vs median ARV $237,760 (144 sales), so the gap between typical sale price and after-repair value is small and margins are tight unless you buy below market.",
+          "relativeRank": "Tight Margin",
+          "zillowSearchUrl": "https://www.zillow.com/homes/for_sale/15226_rb/",
+          "redfinSearchUrl": "https://www.redfin.com/zipcode/15226",
+          "sourceUrl": "https://www.dealscanner.io/invest/brookline",
+          "medianArv": 237760,
+          "salesTrailing12Mo": 144,
+          "redfinZipMedianSalePrice": {
+            "medianSalePrice": 204894,
+            "period": "Nov 2026",
+            "yoyChangePct": -1.2,
+            "homeTypes": "All home types",
+            "sourceUrl": "https://www.redfin.com/zipcode/15226"
+          }
+        },
+        {
+          "name": "Highland Park",
+          "zipCodes": [
+            "15206"
+          ],
+          "typicalHomePrice": 545000,
+          "typicalHomePriceBasis": "DealScanner trailing-12-month median sold price for the neighborhood (data updated Dec 22, 2026)",
+          "flipAppeal": "East End neighborhood that draws cash buyers for character homes and long-term appreciation, but it is pricey: median sold $545,000, above its median ARV of $493,716 (51 sales). Better for appreciation than for a classic buy-low flip.",
+          "relativeRank": "Tight Margin",
+          "zillowSearchUrl": "https://www.zillow.com/homes/for_sale/15206_rb/",
+          "redfinSearchUrl": "https://www.redfin.com/zipcode/15206",
+          "sourceUrl": "https://www.dealscanner.io/invest/highland-park",
+          "redfinZipMedianSalePrice": {
+            "medianSalePrice": 357316,
+            "period": "Nov 2026",
+            "yoyChangePct": 3.9,
+            "homeTypes": "All home types",
+            "sourceUrl": "https://www.redfin.com/zipcode/15206"
+          },
+          "medianArv": 493716,
+          "salesTrailing12Mo": 51,
+          "appealSourceUrls": [
+            "https://we-buy-property.net/blog/pittsburgh-neighborhoods-cash-buyers-active-2026/",
+            "https://www.dealscanner.io/invest/highland-park"
+          ],
+          "zipNote": "15206 also covers East Liberty, Larimer and Morningside, so the ZIP median is not Highland Park alone."
+        }
+      ]
+    },
+    "baltimore-md": {
+      "city": "Baltimore",
+      "state": "MD",
+      "neighborhoods": [
+        {
+          "name": "Canton",
+          "zipCodes": [
+            "21224"
+          ],
+          "typicalHomePrice": "$295,000-$370,000",
+          "typicalHomePriceBasis": "Fortune Homes MD renovated-rowhome ARV range (2026)",
+          "flipAppeal": "Called Baltimore's most predictable flip market, with steady year-round buyer demand, but competition from other investors is real and renovations need to be mid-to-upper grade ($55,000-$85,000).",
+          "relativeRank": "Steady",
+          "zillowSearchUrl": "https://www.zillow.com/homes/for_sale/21224_rb/",
+          "redfinSearchUrl": "https://www.redfin.com/zipcode/21224",
+          "sourceUrl": "https://fortunehomesmd.com/best-neighborhoods-fix-flip-baltimore-2026/",
+          "redfinZipMedianSalePrice": {
+            "medianSalePrice": 316087,
+            "period": "Nov 2026",
+            "yoyChangePct": 6.8,
+            "homeTypes": "All home types",
+            "sourceUrl": "https://www.redfin.com/zipcode/21224"
+          },
+          "renovatedArvRange": [
+            295000,
+            370000
+          ],
+          "typicalRenovationCostRange": [
+            55000,
+            85000
+          ],
+          "zipNote": "21224 also covers Highlandtown and Patterson Park."
+        },
+        {
+          "name": "Federal Hill",
+          "zipCodes": [
+            "21230"
+          ],
+          "typicalHomePrice": "$260,000-$340,000",
+          "typicalHomePriceBasis": "Fortune Homes MD renovated-rowhome sale price range (2026)",
+          "flipAppeal": "Just south of downtown, draws young professionals priced out of Canton. Slightly cheaper to buy into than Canton while still producing strong ARVs; well-priced flips sold in 12-25 days in spring.",
+          "relativeRank": "Strong Margin",
+          "zillowSearchUrl": "https://www.zillow.com/homes/for_sale/21230_rb/",
+          "redfinSearchUrl": "https://www.redfin.com/zipcode/21230",
+          "sourceUrl": "https://fortunehomesmd.com/best-neighborhoods-fix-flip-baltimore-2026/",
+          "redfinZipMedianSalePrice": {
+            "medianSalePrice": 359815,
+            "period": "Nov 2026",
+            "yoyChangePct": 5.8,
+            "homeTypes": "All home types",
+            "sourceUrl": "https://www.redfin.com/zipcode/21230"
+          },
+          "renovatedArvRange": [
+            260000,
+            340000
+          ],
+          "typicalRenovationCostRange": [
+            45000,
+            70000
+          ],
+          "zipNote": "21230 also covers Locust Point, Riverside and Pigtown."
+        },
+        {
+          "name": "Hampden",
+          "zipCodes": [
+            "21211"
+          ],
+          "typicalHomePrice": "$220,000-$300,000",
+          "typicalHomePriceBasis": "Fortune Homes MD renovated-rowhome sale price range (2026)",
+          "flipAppeal": "Named one of the better value-play neighborhoods because acquisition costs are still reasonable relative to ARV, and one of the best starting points for first-time flippers.",
+          "relativeRank": "Top Flip Pick",
+          "zillowSearchUrl": "https://www.zillow.com/homes/for_sale/21211_rb/",
+          "redfinSearchUrl": "https://www.redfin.com/zipcode/21211",
+          "sourceUrl": "https://fortunehomesmd.com/best-neighborhoods-fix-flip-baltimore-2026/",
+          "redfinZipMedianSalePrice": {
+            "medianSalePrice": 309840,
+            "period": "Nov 2026",
+            "yoyChangePct": -0.051,
+            "homeTypes": "All home types",
+            "sourceUrl": "https://www.redfin.com/zipcode/21211"
+          },
+          "renovatedArvRange": [
+            220000,
+            300000
+          ],
+          "typicalRenovationCostRange": [
+            40000,
+            65000
+          ]
+        },
+        {
+          "name": "Pigtown (Washington Village)",
+          "zipCodes": [
+            "21223"
+          ],
+          "typicalHomePrice": "$160,000-$220,000",
+          "typicalHomePriceBasis": "Fortune Homes MD renovated-rowhome sale price range (2026)",
+          "flipAppeal": "Described as one of the most interesting emerging flip markets, with a rising price ceiling. If you buy distressed at the right price the margins can be excellent, but keep the renovation lean ($28,000-$45,000).",
+          "relativeRank": "Strong Margin",
+          "zillowSearchUrl": "https://www.zillow.com/homes/for_sale/21223_rb/",
+          "redfinSearchUrl": "https://www.redfin.com/zipcode/21223",
+          "sourceUrl": "https://fortunehomesmd.com/best-neighborhoods-fix-flip-baltimore-2026/",
+          "redfinZipMedianSalePrice": {
+            "medianSalePrice": 59919,
+            "period": "Nov 2026",
+            "yoyChangePct": -10.7,
+            "homeTypes": "All home types",
+            "sourceUrl": "https://www.redfin.com/zipcode/21223"
+          },
+          "renovatedArvRange": [
+            160000,
+            220000
+          ],
+          "typicalRenovationCostRange": [
+            28000,
+            45000
+          ]
+        }
+      ]
+    },
+    "memphis-tn": {
+      "city": "Memphis",
+      "state": "TN",
+      "neighborhoods": [
+        {
+          "name": "Frayser",
+          "zipCodes": [
+            "38127"
+          ],
+          "typicalHomePrice": 60000,
+          "typicalHomePriceBasis": "Longstep Property Solutions, Shelby County deed records: median flip purchase price, last 5 years (updated Dec 21, 2026)",
+          "flipAppeal": "Busiest flip ZIP in Memphis (754 flips in 5 years). Typical flip bought at $60K and resold at $128K, adding $66K (113.1%), against an estimated $34K of renovation and holding cost.",
+          "relativeRank": "Top Flip Pick",
+          "zillowSearchUrl": "https://www.zillow.com/homes/for_sale/38127_rb/",
+          "redfinSearchUrl": "https://www.redfin.com/zipcode/38127",
+          "sourceUrl": "https://www.staywithlps.com/memphis-house-flipping-report",
+          "redfinZipMedianSalePrice": {
+            "medianSalePrice": 89154,
+            "period": "Nov 2026",
+            "yoyChangePct": -19.0,
+            "homeTypes": "All home types",
+            "sourceUrl": "https://www.redfin.com/zipcode/38127"
+          },
+          "flipStatsLast5Years": {
+            "flips": 754,
+            "typicalBuyPrice": 60000,
+            "typicalResalePrice": 128000,
+            "medianValueAdded": 66000,
+            "valueAddedPct": 113.1,
+            "estRenovationPlusHolding": 34000,
+            "medianDaysHeld": 175
+          }
+        },
+        {
+          "name": "Whitehaven / Westwood",
+          "zipCodes": [
+            "38109"
+          ],
+          "typicalHomePrice": 60000,
+          "typicalHomePriceBasis": "Longstep Property Solutions, Shelby County deed records: median flip purchase price, last 5 years (updated Dec 21, 2026)",
+          "flipAppeal": "Second-busiest flip ZIP (629 flips). Typical buy $60K, resale $130K, $75K value added (119.5%), estimated $35K renovation and holding.",
+          "relativeRank": "Top Flip Pick",
+          "zillowSearchUrl": "https://www.zillow.com/homes/for_sale/38109_rb/",
+          "redfinSearchUrl": "https://www.redfin.com/zipcode/38109",
+          "sourceUrl": "https://www.staywithlps.com/memphis-house-flipping-report",
+          "redfinZipMedianSalePrice": {
+            "medianSalePrice": 74961,
+            "period": "Nov 2026",
+            "yoyChangePct": -16.7,
+            "homeTypes": "All home types",
+            "sourceUrl": "https://www.redfin.com/zipcode/38109"
+          },
+          "flipStatsLast5Years": {
+            "flips": 629,
+            "typicalBuyPrice": 60000,
+            "typicalResalePrice": 130000,
+            "medianValueAdded": 75000,
+            "valueAddedPct": 119.5,
+            "estRenovationPlusHolding": 35000,
+            "medianDaysHeld": 174
+          }
+        },
+        {
+          "name": "Orange Mound / Castalia",
+          "zipCodes": [
+            "38114"
+          ],
+          "typicalHomePrice": 45000,
+          "typicalHomePriceBasis": "Longstep Property Solutions, Shelby County deed records: median flip purchase price, last 5 years (updated Dec 21, 2026)",
+          "flipAppeal": "Low entry price: typical buy $45K, resale $118K, $75K value added (162.4%). ATTOM notes homes bought for $50K or less often lose money nationally, so check condition and scope carefully.",
+          "relativeRank": "Strong Margin",
+          "zillowSearchUrl": "https://www.zillow.com/homes/for_sale/38114_rb/",
+          "redfinSearchUrl": "https://www.redfin.com/zipcode/38114",
+          "sourceUrl": "https://www.staywithlps.com/memphis-house-flipping-report",
+          "redfinZipMedianSalePrice": {
+            "medianSalePrice": 94951,
+            "period": "Nov 2026",
+            "yoyChangePct": 7.9,
+            "homeTypes": "All home types",
+            "sourceUrl": "https://www.redfin.com/zipcode/38114"
+          },
+          "flipStatsLast5Years": {
+            "flips": 271,
+            "typicalBuyPrice": 45000,
+            "typicalResalePrice": 118000,
+            "medianValueAdded": 75000,
+            "valueAddedPct": 162.4,
+            "estRenovationPlusHolding": 31000,
+            "medianDaysHeld": 180
+          }
+        },
+        {
+          "name": "Hickory Hill",
+          "zipCodes": [
+            "38115"
+          ],
+          "typicalHomePrice": 118000,
+          "typicalHomePriceBasis": "Longstep Property Solutions, Shelby County deed records: median flip purchase price, last 5 years (updated Dec 21, 2026)",
+          "flipAppeal": "Higher price point: typical buy $118K, resale $207K, $87K value added (73.9%), but estimated renovation and holding of $55K eats more of the spread.",
+          "relativeRank": "Steady",
+          "zillowSearchUrl": "https://www.zillow.com/homes/for_sale/38115_rb/",
+          "redfinSearchUrl": "https://www.redfin.com/zipcode/38115",
+          "sourceUrl": "https://www.staywithlps.com/memphis-house-flipping-report",
+          "redfinZipMedianSalePrice": {
+            "medianSalePrice": 133181,
+            "period": "Nov 2026",
+            "yoyChangePct": -0.24,
+            "homeTypes": "All home types",
+            "sourceUrl": "https://www.redfin.com/zipcode/38115"
+          },
+          "flipStatsLast5Years": {
+            "flips": 221,
+            "typicalBuyPrice": 118000,
+            "typicalResalePrice": 207000,
+            "medianValueAdded": 87000,
+            "valueAddedPct": 73.9,
+            "estRenovationPlusHolding": 55000,
+            "medianDaysHeld": 146
+          }
+        },
+        {
+          "name": "East Memphis",
+          "zipCodes": [
+            "38117"
+          ],
+          "typicalHomePrice": 145000,
+          "typicalHomePriceBasis": "Longstep Property Solutions, Shelby County deed records: median flip purchase price, last 5 years (updated Dec 21, 2026)",
+          "flipAppeal": "Typical buy $145K, resale $240K, $93K value added (65.5%), with estimated renovation and holding of $64K, leaving a thinner net spread.",
+          "relativeRank": "Tight Margin",
+          "zillowSearchUrl": "https://www.zillow.com/homes/for_sale/38117_rb/",
+          "redfinSearchUrl": "https://www.redfin.com/zipcode/38117",
+          "sourceUrl": "https://www.staywithlps.com/memphis-house-flipping-report",
+          "redfinZipMedianSalePrice": {
+            "medianSalePrice": 289851,
+            "period": "Nov 2026",
+            "yoyChangePct": -3.1,
+            "homeTypes": "All home types",
+            "sourceUrl": "https://www.redfin.com/zipcode/38117"
+          },
+          "flipStatsLast5Years": {
+            "flips": 165,
+            "typicalBuyPrice": 145000,
+            "typicalResalePrice": 240000,
+            "medianValueAdded": 93000,
+            "valueAddedPct": 65.5,
+            "estRenovationPlusHolding": 64000,
+            "medianDaysHeld": 184
+          }
+        }
+      ]
+    },
+    "philadelphia-pa": {
+      "city": "Philadelphia",
+      "state": "PA",
+      "neighborhoods": [
+        {
+          "name": "West Oak Lane",
+          "zipCodes": [
+            "19138"
+          ],
+          "typicalHomePrice": 121000,
+          "typicalHomePriceBasis": "Tomo average initial purchase price of flipped homes in the neighborhood (article dated Apr 29, 2024)",
+          "flipAppeal": "Ranked #3 Philadelphia-area flip neighborhood by Tomo: flipped homes averaged $121K at purchase and $282K at resale (+137%).",
+          "relativeRank": "Top Flip Pick",
+          "zillowSearchUrl": "https://www.zillow.com/homes/for_sale/19138_rb/",
+          "redfinSearchUrl": "https://www.redfin.com/zipcode/19138",
+          "sourceUrl": "https://tomo.com/blog/best-neighborhoods-for-flipping-houses-in-philadelphia/",
+          "redfinZipMedianSalePrice": {
+            "medianSalePrice": 166494,
+            "period": "Nov 2026",
+            "yoyChangePct": -11.2,
+            "homeTypes": "All home types",
+            "sourceUrl": "https://www.redfin.com/zipcode/19138"
+          },
+          "flipStats": {
+            "tomoRank": 3,
+            "avgInitialPurchasePrice": 121000,
+            "avgResalePrice": 282000,
+            "avgPctChange": 137
+          }
+        },
+        {
+          "name": "Nicetown",
+          "zipCodes": [
+            "19140"
+          ],
+          "typicalHomePrice": 78000,
+          "typicalHomePriceBasis": "Tomo average initial purchase price of flipped homes in the neighborhood (article dated Apr 29, 2024)",
+          "flipAppeal": "Ranked #5: flipped homes averaged $78K at purchase and $170K at resale (+130%).",
+          "relativeRank": "Top Flip Pick",
+          "zillowSearchUrl": "https://www.zillow.com/homes/for_sale/19140_rb/",
+          "redfinSearchUrl": "https://www.redfin.com/zipcode/19140",
+          "sourceUrl": "https://tomo.com/blog/best-neighborhoods-for-flipping-houses-in-philadelphia/",
+          "redfinZipMedianSalePrice": {
+            "medianSalePrice": 124936,
+            "period": "Nov 2026",
+            "yoyChangePct": 19.0,
+            "homeTypes": "All home types",
+            "sourceUrl": "https://www.redfin.com/zipcode/19140"
+          },
+          "flipStats": {
+            "tomoRank": 5,
+            "avgInitialPurchasePrice": 78000,
+            "avgResalePrice": 170000,
+            "avgPctChange": 130
+          },
+          "zipNote": "19140 covers Hunting Park and Tioga-Nicetown."
+        },
+        {
+          "name": "Olney - Oak Lane",
+          "zipCodes": [
+            "19120"
+          ],
+          "typicalHomePrice": 124000,
+          "typicalHomePriceBasis": "Tomo average initial purchase price of flipped homes in the neighborhood (article dated Apr 29, 2024)",
+          "flipAppeal": "Ranked #7: flipped homes averaged $124K at purchase and $244K at resale (+119%).",
+          "relativeRank": "Strong Margin",
+          "zillowSearchUrl": "https://www.zillow.com/homes/for_sale/19120_rb/",
+          "redfinSearchUrl": "https://www.redfin.com/zipcode/19120",
+          "sourceUrl": "https://tomo.com/blog/best-neighborhoods-for-flipping-houses-in-philadelphia/",
+          "redfinZipMedianSalePrice": {
+            "medianSalePrice": 179907,
+            "period": "Nov 2026",
+            "yoyChangePct": -10.0,
+            "homeTypes": "All home types",
+            "sourceUrl": "https://www.redfin.com/zipcode/19120"
+          },
+          "flipStats": {
+            "tomoRank": 7,
+            "avgInitialPurchasePrice": 124000,
+            "avgResalePrice": 244000,
+            "avgPctChange": 119
+          },
+          "zipNote": "19120 covers Olney and Feltonville."
+        },
+        {
+          "name": "Bridesburg",
+          "zipCodes": [
+            "19137"
+          ],
+          "typicalHomePrice": 131000,
+          "typicalHomePriceBasis": "Tomo average initial purchase price of flipped homes in the neighborhood (article dated Apr 29, 2024)",
+          "flipAppeal": "Ranked #16: flipped homes averaged $131K at purchase and $254K at resale (+97%), a solid but smaller percentage gain than the top of the list.",
+          "relativeRank": "Steady",
+          "zillowSearchUrl": "https://www.zillow.com/homes/for_sale/19137_rb/",
+          "redfinSearchUrl": "https://www.redfin.com/zipcode/19137",
+          "sourceUrl": "https://tomo.com/blog/best-neighborhoods-for-flipping-houses-in-philadelphia/",
+          "flipStats": {
+            "tomoRank": 16,
+            "avgInitialPurchasePrice": 131000,
+            "avgResalePrice": 254000,
+            "avgPctChange": 97
+          },
+          "redfinZipMedianSalePrice": {
+            "medianSalePrice": 224884,
+            "period": "Nov 2026",
+            "yoyChangePct": -7.3,
+            "homeTypes": "All home types",
+            "sourceUrl": "https://www.redfin.com/zipcode/19137"
+          }
+        }
+      ]
+    },
+    "buffalo-ny": {
+      "city": "Buffalo",
+      "state": "NY",
+      "neighborhoods": [
+        {
+          "name": "Black Rock / Riverside",
+          "zipCodes": [
+            "14213",
+            "14207"
+          ],
+          "typicalHomePrice": "Under $80,000 (distressed)",
+          "typicalHomePriceBasis": "FreeDealCalc 2026 Buffalo guide: typical acquisition price range for the area",
+          "flipAppeal": "Transitioning west-side neighborhoods with strong upside; entry prices under $80K on distressed properties and renovated comps reaching $160K-$230K. Called the best risk/reward profile for investors comfortable with emerging areas.",
+          "relativeRank": "Top Flip Pick",
+          "zillowSearchUrl": "https://www.zillow.com/homes/for_sale/14213_rb/",
+          "redfinSearchUrl": "https://www.redfin.com/zipcode/14213",
+          "sourceUrl": "https://www.freedealcalc.com/blog/house-flipping-buffalo",
+          "redfinZipMedianSalePrice": {
+            "medianSalePrice": 219037,
+            "period": "Nov 2026",
+            "yoyChangePct": -15.8,
+            "homeTypes": "All home types",
+            "sourceUrl": "https://www.redfin.com/zipcode/14213"
+          },
+          "acquisitionPriceRange": [
+            null,
+            80000
+          ],
+          "renovatedArvRange": [
+            160000,
+            230000
+          ],
+          "redfinZipMedianSalePrice_14207": {
+            "medianSalePrice": 184905,
+            "period": "Nov 2026",
+            "yoyChangePct": -2.7,
+            "homeTypes": "All home types",
+            "sourceUrl": "https://www.redfin.com/zipcode/14207"
+          },
+          "zillowSearchUrls": [
+            "https://www.zillow.com/homes/for_sale/14213_rb/",
+            "https://www.zillow.com/homes/for_sale/14207_rb/"
+          ],
+          "redfinSearchUrls": [
+            "https://www.redfin.com/zipcode/14213",
+            "https://www.redfin.com/zipcode/14207"
+          ]
+        },
+        {
+          "name": "South Buffalo / Cazenovia Park",
+          "zipCodes": [
+            "14220"
+          ],
+          "typicalHomePrice": "$70,000-$120,000",
+          "typicalHomePriceBasis": "FreeDealCalc 2026 Buffalo guide: typical acquisition price range for the area",
+          "flipAppeal": "Working-class area with consistent buyer demand; acquisitions $70K-$120K and renovated ARVs $170K-$260K. Described as lower risk than transitional neighborhoods with solid exit liquidity.",
+          "relativeRank": "Strong Margin",
+          "zillowSearchUrl": "https://www.zillow.com/homes/for_sale/14220_rb/",
+          "redfinSearchUrl": "https://www.redfin.com/zipcode/14220",
+          "sourceUrl": "https://www.freedealcalc.com/blog/house-flipping-buffalo",
+          "redfinZipMedianSalePrice": {
+            "medianSalePrice": 249871,
+            "period": "Nov 2026",
+            "yoyChangePct": 7.7,
+            "homeTypes": "All home types",
+            "sourceUrl": "https://www.redfin.com/zipcode/14220"
+          },
+          "acquisitionPriceRange": [
+            70000,
+            120000
+          ],
+          "renovatedArvRange": [
+            170000,
+            260000
+          ]
+        },
+        {
+          "name": "Elmwood Village / Allentown",
+          "zipCodes": [
+            "14222"
+          ],
+          "typicalHomePrice": "$250,000-$400,000",
+          "typicalHomePriceBasis": "FreeDealCalc 2026 Buffalo guide: renovated sale price range (acquisition range not given)",
+          "flipAppeal": "Buffalo's most desirable neighborhood, in high demand from young professionals. Renovated Victorians and Craftsmen sell $250K-$400K, but competition is real and deals mostly surface from estate sales and probate.",
+          "relativeRank": "Tight Margin",
+          "zillowSearchUrl": "https://www.zillow.com/homes/for_sale/14222_rb/",
+          "redfinSearchUrl": "https://www.redfin.com/zipcode/14222",
+          "sourceUrl": "https://www.freedealcalc.com/blog/house-flipping-buffalo",
+          "redfinZipMedianSalePrice": {
+            "medianSalePrice": 462262,
+            "period": "Nov 2026",
+            "yoyChangePct": 10.6,
+            "homeTypes": "All home types",
+            "sourceUrl": "https://www.redfin.com/zipcode/14222"
+          },
+          "renovatedSaleRange": [
+            250000,
+            400000
+          ]
+        }
+      ]
+    },
+    "milwaukee-wi": {
+      "city": "Milwaukee",
+      "state": "WI",
+      "neighborhoods": [
+        {
+          "name": "Walker's Point / south side",
+          "zipCodes": [
+            "53204"
+          ],
+          "typicalHomePrice": 219887,
+          "typicalHomePriceBasis": "Redfin ZIP median sale price, all home types, Nov 2026",
+          "flipAppeal": "Listed by Vortonic as a top Milwaukee flip neighborhood that benefits from Third Ward spillover, with restaurant row driving buyer demand. 53204 is also one of the area's lowest-value ZIPs (median values near $83K-$124K per ForeclosuresDaily), which leaves more room for repairs.",
+          "relativeRank": "Top Flip Pick",
+          "zillowSearchUrl": "https://www.zillow.com/homes/for_sale/53204_rb/",
+          "redfinSearchUrl": "https://www.redfin.com/zipcode/53204",
+          "sourceUrl": "https://vortonic.com/markets/milwaukee-wi",
+          "redfinZipMedianSalePrice": {
+            "medianSalePrice": 219887,
+            "period": "Nov 2026",
+            "yoyChangePct": 30.9,
+            "homeTypes": "All home types",
+            "sourceUrl": "https://www.redfin.com/zipcode/53204"
+          },
+          "appealSourceUrls": [
+            "https://vortonic.com/markets/milwaukee-wi",
+            "https://foreclosuresdaily.com/flipping-houses-milwaukee-wi/"
+          ]
+        },
+        {
+          "name": "Bay View",
+          "zipCodes": [
+            "53207"
+          ],
+          "typicalHomePrice": 304843,
+          "typicalHomePriceBasis": "Redfin ZIP median sale price, all home types, Nov 2026",
+          "flipAppeal": "Listed by Vortonic as a top Milwaukee flip neighborhood; described as Milwaukee's answer to Brooklyn, where renovated homes command premiums from creative professionals.",
+          "relativeRank": "Strong Margin",
+          "zillowSearchUrl": "https://www.zillow.com/homes/for_sale/53207_rb/",
+          "redfinSearchUrl": "https://www.redfin.com/zipcode/53207",
+          "sourceUrl": "https://vortonic.com/markets/milwaukee-wi",
+          "redfinZipMedianSalePrice": {
+            "medianSalePrice": 304843,
+            "period": "Nov 2026",
+            "yoyChangePct": -4.7,
+            "homeTypes": "All home types",
+            "sourceUrl": "https://www.redfin.com/zipcode/53207"
+          }
+        },
+        {
+          "name": "Riverwest",
+          "zipCodes": [
+            "53212"
+          ],
+          "typicalHomePrice": 217888,
+          "typicalHomePriceBasis": "Redfin ZIP median sale price, all home types, Nov 2026",
+          "flipAppeal": "Listed by Vortonic as a top Milwaukee flip neighborhood. 53212 is renter-heavy (about 66%-97% of occupied homes rented across the top renter ZIPs), so worn rentals from tired landlords can be a source of deals.",
+          "relativeRank": "Steady",
+          "zillowSearchUrl": "https://www.zillow.com/homes/for_sale/53212_rb/",
+          "redfinSearchUrl": "https://www.redfin.com/zipcode/53212",
+          "sourceUrl": "https://vortonic.com/markets/milwaukee-wi",
+          "redfinZipMedianSalePrice": {
+            "medianSalePrice": 217888,
+            "period": "Nov 2026",
+            "yoyChangePct": -2.1,
+            "homeTypes": "All home types",
+            "sourceUrl": "https://www.redfin.com/zipcode/53212"
+          },
+          "appealSourceUrls": [
+            "https://vortonic.com/markets/milwaukee-wi",
+            "https://foreclosuresdaily.com/flipping-houses-milwaukee-wi/"
+          ]
+        },
+        {
+          "name": "Sherman Park",
+          "zipCodes": [
+            "53210"
+          ],
+          "typicalHomePrice": 184905,
+          "typicalHomePriceBasis": "Redfin ZIP median sale price, all home types, Nov 2026",
+          "flipAppeal": "Listed by Vortonic as a top Milwaukee flip neighborhood, at a lower price point than Bay View.",
+          "relativeRank": "Steady",
+          "zillowSearchUrl": "https://www.zillow.com/homes/for_sale/53210_rb/",
+          "redfinSearchUrl": "https://www.redfin.com/zipcode/53210",
+          "sourceUrl": "https://vortonic.com/markets/milwaukee-wi",
+          "redfinZipMedianSalePrice": {
+            "medianSalePrice": 184905,
+            "period": "Nov 2026",
+            "yoyChangePct": 23.3,
+            "homeTypes": "All home types",
+            "sourceUrl": "https://www.redfin.com/zipcode/53210"
+          }
+        },
+        {
+          "name": "North side (Amani area)",
+          "zipCodes": [
+            "53206"
+          ],
+          "typicalHomePrice": 97850,
+          "typicalHomePriceBasis": "Redfin ZIP median sale price, all home types, Nov 2026",
+          "flipAppeal": "One of the area's lowest-value ZIPs (median values near $83K-$124K). Cheaper buy prices give more room for repairs and profit, but ForeclosuresDaily says to confirm resale demand before buying.",
+          "relativeRank": "Steady",
+          "zillowSearchUrl": "https://www.zillow.com/homes/for_sale/53206_rb/",
+          "redfinSearchUrl": "https://www.redfin.com/zipcode/53206",
+          "sourceUrl": "https://foreclosuresdaily.com/flipping-houses-milwaukee-wi/",
+          "redfinZipMedianSalePrice": {
+            "medianSalePrice": 97850,
+            "period": "Nov 2026",
+            "yoyChangePct": -2.2,
+            "homeTypes": "All home types",
+            "sourceUrl": "https://www.redfin.com/zipcode/53206"
+          }
+        }
+      ]
+    },
+    "cleveland-oh": {
+      "city": "Cleveland",
+      "state": "OH",
+      "neighborhoods": [
+        {
+          "name": "Clark-Fulton",
+          "zipCodes": [
+            "44109"
+          ],
+          "typicalHomePrice": 108000,
+          "typicalHomePriceBasis": "BiggerPockets investor analysis of Zillow typical home values by Cleveland neighborhood (data through Oct 2026)",
+          "flipAppeal": "Up 45.5% over 5 years and still climbing about 4% a year, with typical value around $108K. Called part of the near West Side sweet spot with the best mix of price point and momentum.",
+          "relativeRank": "Top Flip Pick",
+          "zillowSearchUrl": "https://www.zillow.com/homes/for_sale/44109_rb/",
+          "redfinSearchUrl": "https://www.redfin.com/zipcode/44109",
+          "sourceUrl": "https://www.biggerpockets.com/forums/921/topics/1322327-mapped-all-35-cleveland-neighborhoods-biggest-winners-losers-and-surprises",
+          "redfinZipMedianSalePrice": {
+            "medianSalePrice": 154920,
+            "period": "Nov 2026",
+            "yoyChangePct": -4.8,
+            "homeTypes": "All home types",
+            "sourceUrl": "https://www.redfin.com/zipcode/44109"
+          },
+          "fiveYearChangePct": 45.5,
+          "oneYearChangePct": 4.0,
+          "zipNote": "44109 also covers Brooklyn Centre and Old Brooklyn."
+        },
+        {
+          "name": "Brooklyn Centre",
+          "zipCodes": [
+            "44109"
+          ],
+          "typicalHomePrice": 112000,
+          "typicalHomePriceBasis": "BiggerPockets investor analysis of Zillow typical home values by Cleveland neighborhood (data through Oct 2026)",
+          "flipAppeal": "Up 43.9% over 5 years and about 4.1% in the last year, typical value around $112K; grouped with Clark-Fulton as the near West Side sweet spot.",
+          "relativeRank": "Strong Margin",
+          "zillowSearchUrl": "https://www.zillow.com/homes/for_sale/44109_rb/",
+          "redfinSearchUrl": "https://www.redfin.com/zipcode/44109",
+          "sourceUrl": "https://www.biggerpockets.com/forums/921/topics/1322327-mapped-all-35-cleveland-neighborhoods-biggest-winners-losers-and-surprises",
+          "redfinZipMedianSalePrice": {
+            "medianSalePrice": 154920,
+            "period": "Nov 2026",
+            "yoyChangePct": -4.8,
+            "homeTypes": "All home types",
+            "sourceUrl": "https://www.redfin.com/zipcode/44109"
+          },
+          "fiveYearChangePct": 43.9,
+          "oneYearChangePct": 4.1,
+          "zipNote": "44109 also covers Clark-Fulton and Old Brooklyn."
+        },
+        {
+          "name": "Ohio City",
+          "zipCodes": [
+            "44113"
+          ],
+          "typicalHomePrice": 349820,
+          "typicalHomePriceBasis": "Redfin ZIP median sale price, all home types, Nov 2026 (the source gives no typical value for Ohio City)",
+          "flipAppeal": "Already-gentrified and has cooled: up only 9.0% over 5 years. Described as solid for steady rents, less so for appreciation right now, and entry prices are high.",
+          "relativeRank": "Tight Margin",
+          "zillowSearchUrl": "https://www.zillow.com/homes/for_sale/44113_rb/",
+          "redfinSearchUrl": "https://www.redfin.com/zipcode/44113",
+          "sourceUrl": "https://www.biggerpockets.com/forums/921/topics/1322327-mapped-all-35-cleveland-neighborhoods-biggest-winners-losers-and-surprises",
+          "redfinZipMedianSalePrice": {
+            "medianSalePrice": 349820,
+            "period": "Nov 2026",
+            "yoyChangePct": -3.5,
+            "homeTypes": "All home types",
+            "sourceUrl": "https://www.redfin.com/zipcode/44113"
+          },
+          "fiveYearChangePct": 9.0,
+          "zipNote": "44113 also covers Tremont."
+        },
+        {
+          "name": "Slavic Village",
+          "zipCodes": [
+            "44105"
+          ],
+          "typicalHomePrice": 99949,
+          "typicalHomePriceBasis": "Redfin ZIP median sale price, all home types, Nov 2026 (the source gives no typical value for Slavic Village)",
+          "flipAppeal": "South Broadway values fell 4.7% over the last year. The source calls 44105 a cash-flow / buy-and-hold setup rather than a flip market.",
+          "relativeRank": "Tight Margin",
+          "zillowSearchUrl": "https://www.zillow.com/homes/for_sale/44105_rb/",
+          "redfinSearchUrl": "https://www.redfin.com/zipcode/44105",
+          "sourceUrl": "https://www.biggerpockets.com/forums/921/topics/1322327-mapped-all-35-cleveland-neighborhoods-biggest-winners-losers-and-surprises",
+          "redfinZipMedianSalePrice": {
+            "medianSalePrice": 99949,
+            "period": "Nov 2026",
+            "yoyChangePct": 3.0,
+            "homeTypes": "All home types",
+            "sourceUrl": "https://www.redfin.com/zipcode/44105"
+          },
+          "oneYearChangePct": -4.7,
+          "zipNote": "44105 covers Slavic Village, Union-Miles and Corlett."
+        }
+      ]
+    },
+    "atlanta-ga": {
+      "city": "Atlanta",
+      "state": "GA",
+      "neighborhoods": [
+        {
+          "name": "West End / Historic Westside",
+          "zipCodes": [
+            "30310"
+          ],
+          "typicalHomePrice": 288851,
+          "typicalHomePriceBasis": "Redfin ZIP median sale price, all home types, Nov 2026",
+          "flipAppeal": "Attracts investors for ongoing revitalization, BeltLine expansion and older housing stock with strong value-add potential; many homes need cosmetic or moderate structural updates.",
+          "relativeRank": "Strong Margin",
+          "zillowSearchUrl": "https://www.zillow.com/homes/for_sale/30310_rb/",
+          "redfinSearchUrl": "https://www.redfin.com/zipcode/30310",
+          "sourceUrl": "https://sprivatelending.com/2026/02/best-atlanta-neighborhoods-for-fix-and-flip",
+          "redfinZipMedianSalePrice": {
+            "medianSalePrice": 288851,
+            "period": "Nov 2026",
+            "yoyChangePct": -3.7,
+            "homeTypes": "All home types",
+            "sourceUrl": "https://www.redfin.com/zipcode/30310"
+          }
+        },
+        {
+          "name": "Kirkwood",
+          "zipCodes": [
+            "30317"
+          ],
+          "typicalHomePrice": 591695,
+          "typicalHomePriceBasis": "Redfin ZIP median sale price, all home types, Nov 2026",
+          "flipAppeal": "Popular with young professionals and families wanting character homes close to the city; buyers pay a premium for updated homes, but entry prices are high and budgets must be accurate.",
+          "relativeRank": "Steady",
+          "zillowSearchUrl": "https://www.zillow.com/homes/for_sale/30317_rb/",
+          "redfinSearchUrl": "https://www.redfin.com/zipcode/30317",
+          "sourceUrl": "https://sprivatelending.com/2026/02/best-atlanta-neighborhoods-for-fix-and-flip",
+          "redfinZipMedianSalePrice": {
+            "medianSalePrice": 591695,
+            "period": "Nov 2026",
+            "yoyChangePct": -3.9,
+            "homeTypes": "All home types",
+            "sourceUrl": "https://www.redfin.com/zipcode/30317"
+          }
+        },
+        {
+          "name": "East Atlanta",
+          "zipCodes": [
+            "30316"
+          ],
+          "typicalHomePrice": 449768,
+          "typicalHomePriceBasis": "Redfin ZIP median sale price, all home types, Nov 2026",
+          "flipAppeal": "Grouped with Kirkwood for strong resale demand and buyers willing to pay a premium for updated properties; larger renovations may take more than a few months.",
+          "relativeRank": "Steady",
+          "zillowSearchUrl": "https://www.zillow.com/homes/for_sale/30316_rb/",
+          "redfinSearchUrl": "https://www.redfin.com/zipcode/30316",
+          "sourceUrl": "https://sprivatelending.com/2026/02/best-atlanta-neighborhoods-for-fix-and-flip",
+          "redfinZipMedianSalePrice": {
+            "medianSalePrice": 449768,
+            "period": "Nov 2026",
+            "yoyChangePct": -9.13,
+            "homeTypes": "All home types",
+            "sourceUrl": "https://www.redfin.com/zipcode/30316"
+          },
+          "zipNote": "30316 also covers parts of Ormewood Park and East Atlanta Village."
+        },
+        {
+          "name": "South Atlanta / Lakewood area",
+          "zipCodes": [
+            "30315"
+          ],
+          "typicalHomePrice": 337226,
+          "typicalHomePriceBasis": "Redfin ZIP median sale price, all home types, Nov 2026",
+          "flipAppeal": "Emerging area drawing investors looking for upside at relatively accessible entry prices, though properties may need more extensive renovation.",
+          "relativeRank": "Strong Margin",
+          "zillowSearchUrl": "https://www.zillow.com/homes/for_sale/30315_rb/",
+          "redfinSearchUrl": "https://www.redfin.com/zipcode/30315",
+          "sourceUrl": "https://sprivatelending.com/2026/02/best-atlanta-neighborhoods-for-fix-and-flip",
+          "redfinZipMedianSalePrice": {
+            "medianSalePrice": 337226,
+            "period": "Nov 2026",
+            "yoyChangePct": 20.9,
+            "homeTypes": "All home types",
+            "sourceUrl": "https://www.redfin.com/zipcode/30315"
+          },
+          "zipNote": "30315 includes Lakewood Heights and South Atlanta."
+        }
+      ]
+    }
+  },
+  "seasonality": [
+    {
+      "monthIndex": 1,
+      "month": "Jan",
+      "sellerPremiumPct": 9.6,
+      "buyRating": "Neutral",
+      "sellRating": "Strong to Sell",
+      "note": "Premiums are building into spring: 9.6% above estimated value, a solid time to sell and fairly neutral for buyers.",
+      "numberOfSales": 3323393,
+      "medianSalesPrice": 249900,
+      "medianAvm": 227931
+    },
+    {
+      "monthIndex": 2,
+      "month": "Feb",
+      "sellerPremiumPct": 10.0,
+      "buyRating": "Peak Prices",
+      "sellRating": "Strong to Sell",
+      "note": "One of the stronger seller months at 10.0% above estimated value, as the spring market starts early.",
+      "numberOfSales": 3254136,
+      "medianSalesPrice": 252000,
+      "medianAvm": 229000
+    },
+    {
+      "monthIndex": 3,
+      "month": "Mar",
+      "sellerPremiumPct": 10.7,
+      "buyRating": "Peak Prices",
+      "sellRating": "Best to Sell",
+      "note": "Highest seller premium of the year at 10.7% above estimated value, so it is the best month to sell and the priciest for buyers.",
+      "numberOfSales": 4274970,
+      "medianSalesPrice": 260000,
+      "medianAvm": 234900
+    },
+    {
+      "monthIndex": 4,
+      "month": "Apr",
+      "sellerPremiumPct": 10.2,
+      "buyRating": "Peak Prices",
+      "sellRating": "Best to Sell",
+      "note": "Tied for second at 10.2% above estimated value, a peak spring selling window.",
+      "numberOfSales": 4343450,
+      "medianSalesPrice": 265000,
+      "medianAvm": 240528
+    },
+    {
+      "monthIndex": 5,
+      "month": "May",
+      "sellerPremiumPct": 10.2,
+      "buyRating": "Peak Prices",
+      "sellRating": "Best to Sell",
+      "note": "Tied for second at 10.2% above estimated value, still peak spring for sellers.",
+      "numberOfSales": 4743199,
+      "medianSalesPrice": 270000,
+      "medianAvm": 245000
+    },
+    {
+      "monthIndex": 6,
+      "month": "Jun",
+      "sellerPremiumPct": 10.0,
+      "buyRating": "Peak Prices",
+      "sellRating": "Strong to Sell",
+      "note": "Still strong at 10.0% above estimated value, near the end of the peak season.",
+      "numberOfSales": 5133832,
+      "medianSalesPrice": 275000,
+      "medianAvm": 250000
+    },
+    {
+      "monthIndex": 7,
+      "month": "Jul",
+      "sellerPremiumPct": 8.5,
+      "buyRating": "Good to Buy",
+      "sellRating": "Neutral",
+      "note": "Premiums start easing after mid-year, down to 8.5%.",
+      "numberOfSales": 4958625,
+      "medianSalesPrice": 275000,
+      "medianAvm": 253450
+    },
+    {
+      "monthIndex": 8,
+      "month": "Aug",
+      "sellerPremiumPct": 8.4,
+      "buyRating": "Good to Buy",
+      "sellRating": "Neutral",
+      "note": "Premiums keep easing to 8.4%, which starts to favor buyers.",
+      "numberOfSales": 5037642,
+      "medianSalesPrice": 272000,
+      "medianAvm": 251000
+    },
+    {
+      "monthIndex": 9,
+      "month": "Sep",
+      "sellerPremiumPct": 8.0,
+      "buyRating": "Best to Buy",
+      "sellRating": "Slow Season",
+      "note": "Among the lowest premiums of the year at 8.0%, a good month for buyers to negotiate.",
+      "numberOfSales": 4531756,
+      "medianSalesPrice": 270000,
+      "medianAvm": 250000
+    },
+    {
+      "monthIndex": 10,
+      "month": "Oct",
+      "sellerPremiumPct": 7.9,
+      "buyRating": "Best to Buy",
+      "sellRating": "Slow Season",
+      "note": "Lowest seller premium of the year at 7.9%, the best month for buyers and the slowest for sellers.",
+      "numberOfSales": 4535091,
+      "medianSalesPrice": 268750,
+      "medianAvm": 249000
+    },
+    {
+      "monthIndex": 11,
+      "month": "Nov",
+      "sellerPremiumPct": 8.3,
+      "buyRating": "Best to Buy",
+      "sellRating": "Slow Season",
+      "note": "Near the bottom at 8.3% above estimated value, still a buyer-friendly month.",
+      "numberOfSales": 3951862,
+      "medianSalesPrice": 269690,
+      "medianAvm": 249000
+    },
+    {
+      "monthIndex": 12,
+      "month": "Dec",
+      "sellerPremiumPct": 9.1,
+      "buyRating": "Neutral",
+      "sellRating": "Neutral",
+      "note": "Premiums tick back up to 9.1%, a middle-of-the-road month for both sides.",
+      "numberOfSales": 4145133,
+      "medianSalesPrice": 269900,
+      "medianAvm": 247330
+    }
+  ],
+  "seasonalitySource": {
+    "sourceName": "ATTOM, Best Days to Sell a Home (2026 analysis of 2015-2025 sales)",
+    "sourceUrl": "https://www.attomdata.com/news/market-trends/home-sales-prices/2026-best-days-to-sell-a-home/",
+    "metric": "Seller premium: median sales price vs median automated valuation (AVM) for homes closing in that month, 2015-2025, 52M+ sales",
+    "summary": "Best months to sell are March (10.7% premium), April and May (10.2%), with February and June close behind (10.0%). Best months to buy are the fall low points: October (7.9%), September (8.0%) and November (8.3%). Homes sold above estimated value in every month. Buy and sell ratings are our labels based on ranking the 12 monthly premiums.",
+    "flipperTip": "A flipper buys like a buyer and sells like a seller: the data favors buying in early fall and listing the finished flip in March to May. With ATTOM's Q3 2026 average of 151 days from purchase to resale, a house bought in October to November would typically be ready to sell around March to April."
+  }
+}

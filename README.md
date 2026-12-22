@@ -1,6 +1,6 @@
 # Flip Deal Desk
 
-Mobile-first fix-and-flip desk: deal calculator, sourced rehab costs, hard money lenders, and real flip breakdowns.
+Mobile-first fix-and-flip desk: deal calculator, sourced rehab costs, hard money lenders, real flip breakdowns, and markets & timing.
 
 ## Setup
 
@@ -10,7 +10,7 @@ npm install
 npm run dev
 ```
 
-Public pages work from `data/seed.json` even before Postgres is configured.
+Public pages work from `data/seed.json` and `data/markets.json` even before Postgres is configured.
 
 When `DATABASE_URL` or `POSTGRES_URL` is set, the app creates tables from `db/schema.sql` and seeds the 46 sourced entries.
 

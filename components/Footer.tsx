@@ -12,6 +12,9 @@ export function Footer() {
             advertised rates as starting points, not quotes.
           </p>
           <div className="mt-4 flex flex-wrap gap-3 text-sm">
+            <Link href="/markets" className="underline-offset-2 hover:underline">
+              Markets & timing
+            </Link>
             <Link href="/rehab-costs" className="underline-offset-2 hover:underline">
               Rehab costs
             </Link>

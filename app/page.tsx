@@ -26,6 +26,13 @@ export default async function HomePage() {
       </Suspense>
 
       <section className="grid gap-3 sm:grid-cols-2">
+        <Link href="/markets" className="card tap flex items-center justify-between px-4 py-4 sm:col-span-2">
+          <span>
+            <span className="block text-sm text-muted">Where and when to flip?</span>
+            <span className="serif text-xl">Open Markets & Timing</span>
+          </span>
+          <span aria-hidden>→</span>
+        </Link>
         <Link href="/rehab-costs" className="card tap flex items-center justify-between px-4 py-4">
           <span>
             <span className="block text-sm text-muted">Need a rehab number?</span>

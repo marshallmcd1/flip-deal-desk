@@ -51,8 +51,13 @@ function Field({
 export function DealCalculator() {
   const searchParams = useSearchParams();
   const rehabFromQuery = Number(searchParams.get("rehab"));
+  const purchaseFromQuery = Number(searchParams.get("purchase"));
   const [inputs, setInputs] = useState<DealInputs>({
     ...DEFAULT_DEAL,
+    purchasePrice:
+      Number.isFinite(purchaseFromQuery) && purchaseFromQuery > 0
+        ? purchaseFromQuery
+        : DEFAULT_DEAL.purchasePrice,
     rehabBudget:
       Number.isFinite(rehabFromQuery) && rehabFromQuery > 0
         ? rehabFromQuery
