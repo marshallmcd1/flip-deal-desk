@@ -161,13 +161,35 @@ function LocalMarketCard({ result }: { result: MarketLookupResult }) {
         </a>
         <Link
           className="btn btn-primary w-full"
-          href={`/?purchase=${result.census.medianHomeValue}#calculator`}
+          href={calculatorHref(
+            result.census.medianHomeValue,
+            result.housingStats?.daysOnMarket?.medianDaysOnMarket,
+          )}
         >
           Run in Deal Calculator
+        </Link>
+        <Link
+          className="btn btn-ghost w-full sm:col-span-3"
+          href={calculatorHref(
+            result.census.medianHomeValue,
+            result.housingStats?.daysOnMarket?.medianDaysOnMarket,
+            true,
+          )}
+        >
+          Worth Your Time? Flip vs. Day Job
         </Link>
       </div>
     </article>
   );
+}
+
+function calculatorHref(purchase: number, dom?: number, worth = false) {
+  const params = new URLSearchParams();
+  params.set("purchase", String(purchase));
+  if (dom && Number.isFinite(dom) && dom > 0) {
+    params.set("dom", String(Math.round(dom)));
+  }
+  return `/?${params.toString()}#${worth ? "worth-your-time" : "calculator"}`;
 }
 
 function Stat({ label, value }: { label: string; value: string }) {

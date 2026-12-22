@@ -3,8 +3,14 @@
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { useMemo, useState } from "react";
+import { WorthYourTime } from "@/components/WorthYourTime";
 import { calculateDeal, DEFAULT_DEAL, type DealInputs } from "@/lib/calculator";
 import { money, pct } from "@/lib/format";
+import {
+  DEFAULT_WORTH,
+  listingWeeksFromDom,
+  type WorthInputs,
+} from "@/lib/worth-your-time";
 
 function Field({
   label,
@@ -52,6 +58,7 @@ export function DealCalculator() {
   const searchParams = useSearchParams();
   const rehabFromQuery = Number(searchParams.get("rehab"));
   const purchaseFromQuery = Number(searchParams.get("purchase"));
+  const domFromQuery = Number(searchParams.get("dom"));
   const [inputs, setInputs] = useState<DealInputs>({
     ...DEFAULT_DEAL,
     purchasePrice:
@@ -63,11 +70,22 @@ export function DealCalculator() {
         ? rehabFromQuery
         : DEFAULT_DEAL.rehabBudget,
   });
+  const [worth, setWorth] = useState<WorthInputs>({
+    ...DEFAULT_WORTH,
+    rehabWeeks: DEFAULT_DEAL.holdingMonths * 4,
+    listingWeeks:
+      Number.isFinite(domFromQuery) && domFromQuery > 0
+        ? listingWeeksFromDom(domFromQuery)
+        : DEFAULT_WORTH.listingWeeks,
+  });
 
   const result = useMemo(() => calculateDeal(inputs), [inputs]);
 
   function set<K extends keyof DealInputs>(key: K, value: number) {
     setInputs((current) => ({ ...current, [key]: value }));
+    if (key === "holdingMonths") {
+      setWorth((current) => ({ ...current, rehabWeeks: Math.max(0, value) * 4 }));
+    }
   }
 
   return (
@@ -136,9 +154,20 @@ export function DealCalculator() {
             <Link href="/lenders" className="btn btn-ghost w-full">
               Compare hard money lenders
             </Link>
+            <a href="#worth-your-time" className="btn btn-ghost w-full">
+              Flip vs. day job
+            </a>
           </div>
         </aside>
       </div>
+
+      <WorthYourTime
+        deal={inputs}
+        result={result}
+        worth={worth}
+        onWorthChange={setWorth}
+        onHoldingMonthsChange={(months) => set("holdingMonths", months)}
+      />
     </section>
   );
 }

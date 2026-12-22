@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
 import { DealCalculator } from "@/components/DealCalculator";
+import { HashScroll } from "@/components/HashScroll";
 import { NewsletterForm } from "@/components/NewsletterForm";
 import { getFlips, getLenders, getRehabCosts } from "@/lib/entries";
 import { displayOrDash, money } from "@/lib/format";
@@ -22,6 +23,7 @@ export default async function HomePage() {
   return (
     <div className="space-y-10">
       <Suspense fallback={<div className="card h-80 animate-pulse" />}>
+        <HashScroll />
         <DealCalculator />
       </Suspense>
 

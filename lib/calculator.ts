@@ -31,7 +31,7 @@ export const DEFAULT_DEAL: DealInputs = {
   ltcPct: 90,
   interestRatePct: 10,
   originationPoints: 2,
-  holdingMonths: 6,
+  holdingMonths: 4,
   buyingCosts: 3500,
   sellingCosts: 15000,
   closingCosts: 3000,

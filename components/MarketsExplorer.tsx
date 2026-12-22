@@ -68,6 +68,12 @@ export function MarketsExplorer({ data }: { data: MarketsFile }) {
         </h1>
       </header>
 
+      <p>
+        <Link href="/#worth-your-time" className="btn btn-ghost">
+          Worth Your Time? Compare this flip with your day job
+        </Link>
+      </p>
+
       <MarketSearch
         onResult={(result) => {
           setSearchResult(result);
@@ -212,12 +218,20 @@ export function MarketsExplorer({ data }: { data: MarketsFile }) {
                       </a>
                     ))}
                     {purchase ? (
-                      <Link
-                        className="btn btn-primary"
-                        href={`/?purchase=${purchase}#calculator`}
-                      >
-                        Run in Calculator
-                      </Link>
+                      <>
+                        <Link
+                          className="btn btn-primary"
+                          href={`/?purchase=${purchase}#calculator`}
+                        >
+                          Run in Calculator
+                        </Link>
+                        <Link
+                          className="btn btn-ghost"
+                          href={`/?purchase=${purchase}#worth-your-time`}
+                        >
+                          Worth Your Time?
+                        </Link>
+                      </>
                     ) : null}
                   </div>
                   <a
