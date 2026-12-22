@@ -1,4 +1,5 @@
 import { inflateRawSync } from "node:zlib";
+import { getHousingStats } from "@/lib/housing-stats";
 import { marketsData, type MarketCity } from "@/lib/markets";
 import type { MarketLookupResult } from "@/lib/market-lookup-types";
 import { STATE_FIPS, STATE_NAMES, stateAbbrFromName } from "@/lib/states";
@@ -60,6 +61,7 @@ export async function lookupMarket(query: string): Promise<MarketLookupResult> {
     zip: null,
     census,
     geographyType: "place",
+    placeGeoid: place.geoid,
   });
 }
 
@@ -75,10 +77,11 @@ async function lookupZip(query: string, zip: string): Promise<MarketLookupResult
     zip,
     census,
     geographyType: "zcta",
+    placeGeoid: null,
   });
 }
 
-function buildResult(input: {
+async function buildResult(input: {
   query: string;
   published: MarketCity | null;
   city: string;
@@ -86,7 +89,8 @@ function buildResult(input: {
   zip: string | null;
   census: AcsValues;
   geographyType: "place" | "zcta";
-}): MarketLookupResult {
+  placeGeoid: string | null;
+}): Promise<MarketLookupResult> {
   const stateName = STATE_NAMES[input.stateAbbr] || input.stateAbbr;
   const stateRow = marketsData.states.find((row) => row.state === stateName);
   const national = marketsData.nationalBenchmark;
@@ -126,6 +130,12 @@ function buildResult(input: {
   );
 
   const slug = `${slugify(input.city)}-${input.stateAbbr.toLowerCase()}`;
+  const housingStats = await getHousingStats({
+    city: input.city,
+    stateAbbr: input.stateAbbr,
+    zip: input.zip,
+    placeGeoid: input.placeGeoid,
+  });
   return {
     query: input.query,
     matchedPublishedMetro: Boolean(input.published),
@@ -153,6 +163,8 @@ function buildResult(input: {
     redfinUrl: input.zip
       ? `https://www.redfin.com/zipcode/${input.zip}`
       : `https://www.redfin.com/search?q=${encodeURIComponent(`${input.city}, ${input.stateAbbr}`)}`,
+    housingStats,
+    placeGeoid: input.placeGeoid,
   };
 }
 

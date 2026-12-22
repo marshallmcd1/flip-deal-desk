@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { FormEvent, useState } from "react";
 import { money, pct } from "@/lib/format";
+import { HousingStatsGrid } from "@/components/HousingStatsGrid";
 import type { MarketLookupResult } from "@/lib/market-lookup-types";
 
 const EXAMPLES = ["Manitowoc, WI", "Pittsburgh, PA", "Memphis, TN", "54220"];
@@ -150,6 +151,7 @@ function LocalMarketCard({ result }: { result: MarketLookupResult }) {
           {result.publishedMetro.reportPeriod}).
         </p>
       ) : null}
+      {result.housingStats ? <HousingStatsGrid stats={result.housingStats} /> : null}
       <div className="mt-4 grid gap-2 sm:grid-cols-3">
         <a className="btn btn-ghost w-full" href={result.zillowUrl} target="_blank" rel="noreferrer">
           Homes for Sale on Zillow

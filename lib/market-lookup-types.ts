@@ -1,3 +1,4 @@
+import type { HousingStats } from "@/lib/housing-stats-types";
 import type { MarketCity } from "@/lib/markets";
 
 export type MarketLookupResult = {
@@ -30,4 +31,6 @@ export type MarketLookupResult = {
   vsUsAveragePct: number;
   zillowUrl: string;
   redfinUrl: string;
+  housingStats: HousingStats;
+  placeGeoid: string | null;
 };

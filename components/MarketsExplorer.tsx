@@ -8,6 +8,7 @@ import {
   formatProfit,
   formatRoi,
 } from "@/components/MarketCharts";
+import { HousingStatsLoader } from "@/components/HousingStatsGrid";
 import { MarketSearch } from "@/components/MarketSearch";
 import type { MarketLookupResult } from "@/lib/market-lookup-types";
 import { money, pct } from "@/lib/format";
@@ -373,6 +374,11 @@ function CityView({
         </p>
       ) : null}
 
+      <HousingStatsLoader
+        key={`${selected.city}-${selected.state}`}
+        query={`${selected.city}, ${selected.state}`}
+      />
+
       <div className="pt-1">
         <h3 className="mb-3 text-sm font-semibold uppercase tracking-[0.12em] text-muted">
           Top, selected, bottom, and US average
@@ -511,6 +517,8 @@ function StateView({
           note="State figures are Q3 2026 ATTOM"
         />
       </div>
+
+      <HousingStatsLoader key={selected.state} state={selected.state} />
 
       <HorizontalBars
         items={ranked.map((state) => ({
