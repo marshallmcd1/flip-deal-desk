@@ -1,3 +1,5 @@
+export type FundingMode = "cash" | "financed";
+
 export type DealInputs = {
   purchasePrice: number;
   arv: number;
@@ -9,6 +11,7 @@ export type DealInputs = {
   buyingCosts: number;
   sellingCosts: number;
   closingCosts: number;
+  holdingCosts: number;
 };
 
 export type DealResult = {
@@ -18,10 +21,12 @@ export type DealResult = {
   downPayment: number;
   originationFee: number;
   interestCost: number;
+  financingCost: number;
   totalCashNeeded: number;
   totalProjectCost: number;
   netProfit: number;
   roi: number;
+  fundingMode: FundingMode;
 };
 
 export const DEFAULT_DEAL: DealInputs = {
@@ -35,13 +40,17 @@ export const DEFAULT_DEAL: DealInputs = {
   buyingCosts: 3500,
   sellingCosts: 15000,
   closingCosts: 3000,
+  holdingCosts: 1600,
 };
 
 export function n(value: number) {
   return Number.isFinite(value) ? value : 0;
 }
 
-export function calculateDeal(raw: DealInputs): DealResult {
+export function calculateDeal(
+  raw: DealInputs,
+  fundingMode: FundingMode = "financed",
+): DealResult {
   const purchasePrice = n(raw.purchasePrice);
   const arv = n(raw.arv);
   const rehabBudget = n(raw.rehabBudget);
@@ -52,22 +61,32 @@ export function calculateDeal(raw: DealInputs): DealResult {
   const buyingCosts = n(raw.buyingCosts);
   const sellingCosts = n(raw.sellingCosts);
   const closingCosts = n(raw.closingCosts);
+  const holdingCosts = n(raw.holdingCosts);
 
   const maxOffer70 = arv * 0.7 - rehabBudget;
   const within70 = purchasePrice <= maxOffer70;
-  const loanAmount = (purchasePrice + rehabBudget) * (ltcPct / 100);
+  const financed = fundingMode === "financed";
+  const loanAmount = financed ? (purchasePrice + rehabBudget) * (ltcPct / 100) : 0;
   const downPayment = Math.max(0, purchasePrice + rehabBudget - loanAmount);
-  const originationFee = loanAmount * (originationPoints / 100);
-  const interestCost =
-    loanAmount * (interestRatePct / 100) * (holdingMonths / 12);
+  const originationFee = financed ? loanAmount * (originationPoints / 100) : 0;
+  const interestCost = financed
+    ? loanAmount * (interestRatePct / 100) * (holdingMonths / 12)
+    : 0;
+  const financingCost = originationFee + interestCost;
   const totalCashNeeded =
-    downPayment + buyingCosts + closingCosts + originationFee + interestCost;
+    downPayment +
+    buyingCosts +
+    closingCosts +
+    holdingCosts +
+    originationFee +
+    interestCost;
   const totalProjectCost =
     purchasePrice +
     rehabBudget +
     buyingCosts +
     sellingCosts +
     closingCosts +
+    holdingCosts +
     originationFee +
     interestCost;
   const netProfit = arv - totalProjectCost;
@@ -80,9 +99,18 @@ export function calculateDeal(raw: DealInputs): DealResult {
     downPayment,
     originationFee,
     interestCost,
+    financingCost,
     totalCashNeeded,
     totalProjectCost,
     netProfit,
     roi,
+    fundingMode,
+  };
+}
+
+export function compareFunding(raw: DealInputs) {
+  return {
+    cash: calculateDeal(raw, "cash"),
+    financed: calculateDeal(raw, "financed"),
   };
 }

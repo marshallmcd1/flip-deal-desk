@@ -160,7 +160,11 @@ export function WorthYourTime({
           <OutputTile
             label="Cash needed upfront"
             value={money(result.totalCashNeeded)}
-            note={`Down payment/gap ${money(result.downPayment)} + buying ${money(deal.buyingCosts)} + closing ${money(deal.closingCosts)} + points ${money(result.originationFee)} + holding interest ${money(result.interestCost)}. Rehab not covered by the loan is already in the down-payment gap.`}
+            note={
+              result.fundingMode === "cash"
+                ? `All-cash: purchase ${money(deal.purchasePrice)} + rehab ${money(deal.rehabBudget)} + buying ${money(deal.buyingCosts)} + closing ${money(deal.closingCosts)} + holding costs ${money(deal.holdingCosts)}. No loan interest or points.`
+                : `Down payment/gap ${money(result.downPayment)} + buying ${money(deal.buyingCosts)} + closing ${money(deal.closingCosts)} + holding costs ${money(deal.holdingCosts)} + points ${money(result.originationFee)} + holding interest ${money(result.interestCost)}. Rehab not covered by the loan is already in the down-payment gap.`
+            }
           />
           <OutputTile
             label="Total time until payday"
