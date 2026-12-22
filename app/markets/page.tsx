@@ -5,7 +5,7 @@ import { marketsData } from "@/lib/markets";
 export const metadata: Metadata = {
   title: "Markets & timing",
   description:
-    "Compare sourced city and state flipping ROI, neighborhood flip picks, live home searches, and ATTOM buy/sell seasonality.",
+    "Search any US city or ZIP, compare sourced flipping ROI, neighborhood picks, live home searches, and ATTOM buy/sell seasonality.",
 };
 
 export default function MarketsPage() {

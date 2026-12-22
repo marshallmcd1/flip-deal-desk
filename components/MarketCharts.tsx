@@ -9,6 +9,7 @@ export type BarItem = {
   value: number;
   secondary?: string;
   period?: string;
+  accent?: boolean;
 };
 
 export function HorizontalBars({
@@ -65,7 +66,9 @@ export function HorizontalBars({
               formatValue={formatValue}
               secondary={item.secondary}
               period={item.period}
-              tone={item.id === selectedId ? "selected" : "default"}
+              tone={
+                item.accent ? "search" : item.id === selectedId ? "selected" : "default"
+              }
             />
           </button>
         ))}
@@ -96,22 +99,30 @@ function BarRow({
   formatValue: (value: number) => string;
   secondary?: string;
   period?: string;
-  tone: "default" | "selected" | "benchmark";
+  tone: "default" | "selected" | "benchmark" | "search";
 }) {
   const width = `${Math.max(4, (Math.abs(value) / max) * 100)}%`;
   const fill =
-    tone === "selected"
-      ? "bg-forest"
-      : tone === "benchmark"
-        ? "bg-gold"
-        : value < 0
-          ? "bg-[#9b2c2c]"
-          : "bg-[#8aa392]";
+    tone === "search"
+      ? "bg-[#1d4e89]"
+      : tone === "selected"
+        ? "bg-forest"
+        : tone === "benchmark"
+          ? "bg-gold"
+          : value < 0
+            ? "bg-[#9b2c2c]"
+            : "bg-[#8aa392]";
 
   return (
     <div
       className={`rounded-xl px-2 py-2 ${
-        tone === "selected" ? "bg-[#e7efe9]" : tone === "benchmark" ? "bg-[#f6ecda]" : ""
+        tone === "search"
+          ? "bg-[#e4eef8]"
+          : tone === "selected"
+            ? "bg-[#e7efe9]"
+            : tone === "benchmark"
+              ? "bg-[#f6ecda]"
+              : ""
       }`}
     >
       <div className="mb-1 flex items-baseline justify-between gap-3 text-sm">

@@ -8,6 +8,8 @@ import {
   formatProfit,
   formatRoi,
 } from "@/components/MarketCharts";
+import { MarketSearch } from "@/components/MarketSearch";
+import type { MarketLookupResult } from "@/lib/market-lookup-types";
 import { money, pct } from "@/lib/format";
 import {
   citiesWithRoi,
@@ -37,6 +39,7 @@ export function MarketsExplorer({ data }: { data: MarketsFile }) {
     neighborhoodCities[0]?.[0] ?? "",
   );
   const [holdMonths, setHoldMonths] = useState(6);
+  const [searchResult, setSearchResult] = useState<MarketLookupResult | null>(null);
 
   const selectedCity = roiCities.find((city) => city.id === cityId) ?? roiCities[0];
   const selectedState =
@@ -62,7 +65,20 @@ export function MarketsExplorer({ data }: { data: MarketsFile }) {
         <h1 className="serif mt-1 text-3xl sm:text-4xl">
           Where flips pencil, and when to buy or sell
         </h1>
-        <p className="mt-2 max-w-3xl text-sm leading-6 text-muted">
+      </header>
+
+      <MarketSearch
+        onResult={(result) => {
+          setSearchResult(result);
+          if (result?.publishedMetro?.grossRoiPct != null) {
+            pickCity(result.publishedMetro.id);
+          } else if (result) {
+            setView("city");
+          }
+        }}
+      />
+
+      <p className="max-w-3xl text-sm leading-6 text-muted">
           All figures are copied from the cited public sources. Nothing is estimated
           except dollar gross profit for six Q1 2026 metros, which is median resale
           minus median purchase — ATTOM&apos;s own definition — and is labeled on those
@@ -71,7 +87,6 @@ export function MarketsExplorer({ data }: { data: MarketsFile }) {
           profit and gross ROI are before renovation, holding, financing and selling
           costs, which ATTOM says typically run 20% to 33% of after-repair value.
         </p>
-      </header>
 
       <section className="card p-4 sm:p-6">
         <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
@@ -108,6 +123,7 @@ export function MarketsExplorer({ data }: { data: MarketsFile }) {
             nationalPeriod={national.reportPeriod}
             onPick={pickCity}
             hasNeighborhoods={Boolean(data.neighborhoodsByCity[selectedCity.id])}
+            searchResult={searchResult}
           />
         ) : null}
 
@@ -291,6 +307,7 @@ function CityView({
   nationalPeriod,
   onPick,
   hasNeighborhoods,
+  searchResult,
 }: {
   cities: MarketCity[];
   selected: MarketCity;
@@ -299,6 +316,7 @@ function CityView({
   nationalPeriod: string;
   onPick: (id: string) => void;
   hasNeighborhoods: boolean;
+  searchResult: MarketLookupResult | null;
 }) {
   const rank = rankByRoi(cities, selected.grossRoiPct ?? 0);
   const delta = (selected.grossRoiPct ?? 0) - nationalRoi;
@@ -360,14 +378,17 @@ function CityView({
           Top, selected, bottom, and US average
         </h3>
         <HorizontalBars
-          items={[
-            ...top,
-            selected,
-            ...bottom.filter((city) => city.id !== selected.id && !top.some((item) => item.id === city.id)),
-          ]
-            .filter((city, index, list) => list.findIndex((item) => item.id === city.id) === index)
-            .map((city) => cityBar(city))}
-          selectedId={selected.id}
+          items={withSearchBar(
+            [
+              ...top,
+              selected,
+              ...bottom.filter((city) => city.id !== selected.id && !top.some((item) => item.id === city.id)),
+            ]
+              .filter((city, index, list) => list.findIndex((item) => item.id === city.id) === index)
+              .map((city) => cityBar(city)),
+            searchResult,
+          )}
+          selectedId={searchResult ? searchBarId(searchResult) : selected.id}
           benchmark={{ label: `US average · ${nationalPeriod}`, value: nationalRoi }}
           valueLabel="gross ROI"
           formatValue={formatRoi}
@@ -380,8 +401,11 @@ function CityView({
           All 35 metros with published gross ROI
         </h3>
         <HorizontalBars
-          items={cities.map((city) => cityBar(city))}
-          selectedId={selected.id}
+          items={withSearchBar(
+            cities.map((city) => cityBar(city)),
+            searchResult,
+          )}
+          selectedId={searchResult ? searchBarId(searchResult) : selected.id}
           benchmark={{ label: `US average · ${nationalPeriod}`, value: nationalRoi }}
           valueLabel="gross ROI"
           formatValue={formatRoi}
@@ -524,6 +548,30 @@ function cityBar(city: MarketCity) {
       city.grossProfit === null ? undefined : `${money(city.grossProfit)} gross profit`,
     period: city.reportPeriod,
   };
+}
+
+function searchBarId(result: MarketLookupResult) {
+  return result.publishedMetro?.id || `search-${result.city}-${result.stateAbbr}-${result.zip || "city"}`;
+}
+
+function withSearchBar(
+  items: Array<ReturnType<typeof cityBar>>,
+  searchResult: MarketLookupResult | null,
+) {
+  if (!searchResult) return items;
+  const id = searchBarId(searchResult);
+  const searchBar = {
+    id,
+    label: `${searchResult.city}, ${searchResult.stateAbbr}${
+      searchResult.zip ? ` ${searchResult.zip}` : ""
+    }`,
+    value: searchResult.attom.roiPct,
+    secondary: `${money(searchResult.estimatedGrossFlipSpread)} estimated spread · ${searchResult.estimateLabel}`,
+    period: searchResult.attom.reportPeriod,
+    accent: true,
+  };
+  const without = items.filter((item) => item.id !== id);
+  return [searchBar, ...without];
 }
 
 function CompareCard({
