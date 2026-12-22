@@ -1,4 +1,4 @@
--- Flip Deal Desk schema. Safe to run repeatedly.
+-- Start up houses schema. Safe to run repeatedly.
 
 CREATE TABLE IF NOT EXISTS entries (
   id SERIAL PRIMARY KEY,

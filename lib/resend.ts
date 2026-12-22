@@ -7,7 +7,7 @@ export function getResend() {
 }
 
 export function resendFrom() {
-  return process.env.RESEND_FROM || "Flip Deal Desk <onboarding@resend.dev>";
+  return process.env.RESEND_FROM || "Start up houses <onboarding@resend.dev>";
 }
 
 export function resendSegmentId() {

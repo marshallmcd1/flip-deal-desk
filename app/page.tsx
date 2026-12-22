@@ -6,9 +6,12 @@ import { HashScroll } from "@/components/HashScroll";
 import { NewsletterForm } from "@/components/NewsletterForm";
 import { getFlips, getLenders, getRehabCosts } from "@/lib/entries";
 import { displayOrDash, money } from "@/lib/format";
+import { SITE_NAME } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Fix-and-flip deal calculator",
+  title: {
+    absolute: `${SITE_NAME} · Fix-and-flip deal calculator`,
+  },
   description:
     "Run a fix-and-flip deal with purchase, ARV, rehab, hard money carry, the 70% rule, cash needed, profit, and ROI.",
 };
@@ -53,7 +56,7 @@ export default async function HomePage() {
 
       <section>
         <div className="mb-4 flex items-end justify-between gap-3">
-          <h2 className="serif text-2xl">Lenders on the desk</h2>
+          <h2 className="serif text-2xl">Lenders on Start up houses</h2>
           <Link href="/lenders" className="text-sm font-semibold text-forest">
             See all {lenders.length}
           </Link>
@@ -121,7 +124,7 @@ export default async function HomePage() {
       </section>
 
       <section className="card p-5 sm:p-6">
-        <h2 className="serif text-2xl">Tuesday deal picks</h2>
+        <h2 className="serif text-2xl">Start up houses Tuesday picks</h2>
         <p className="mt-2 max-w-xl text-sm leading-6 text-muted">
           Five sourced items: a lender note, a rehab range, and a flip lesson.
         </p>

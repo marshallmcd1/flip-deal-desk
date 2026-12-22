@@ -98,7 +98,9 @@ async function seedSponsor(db: Pool) {
   await db.query(
     `INSERT INTO sponsor_weeks (slug, name, tagline, target_url, active, week_start)
      VALUES ($1, $2, $3, $4, TRUE, CURRENT_DATE)
-     ON CONFLICT (slug) DO NOTHING`,
+     ON CONFLICT (slug) DO UPDATE SET
+       name = CASE WHEN sponsor_weeks.name = 'Flip Deal Desk' THEN EXCLUDED.name ELSE sponsor_weeks.name END,
+       tagline = CASE WHEN sponsor_weeks.tagline = 'Reach active flippers — sponsor this week''s desk' THEN EXCLUDED.tagline ELSE sponsor_weeks.tagline END`,
     [
       HOUSE_SPONSOR.slug,
       HOUSE_SPONSOR.name,

@@ -69,7 +69,7 @@ export function NewsletterForm({
         </p>
       ) : (
         <p className="mt-2 text-sm text-muted">
-          Weekly sourced lenders, rehab ranges, and flip lessons. No junk lists.
+          Start up houses weekly picks: sourced lenders, rehab ranges, and flip lessons. No junk lists.
         </p>
       )}
     </form>

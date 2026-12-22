@@ -3,9 +3,9 @@ import { SponsorInquiryForm } from "@/components/SponsorInquiryForm";
 import { getPublicStats } from "@/lib/stats";
 
 export const metadata: Metadata = {
-  title: "Sponsor Flip Deal Desk",
+  title: "Sponsor Start up houses",
   description:
-    "Sponsor packages for the Flip Deal Desk site banner, weekly newsletter, and featured lender listings.",
+    "Sponsor packages for the Start up houses site banner, weekly newsletter, and featured lender listings.",
 };
 
 export default async function SponsorPage() {
@@ -19,7 +19,7 @@ export default async function SponsorPage() {
         </p>
         <h1 className="serif mt-1 text-3xl sm:text-4xl">Reach flippers while they underwrite</h1>
         <p className="mt-2 max-w-2xl text-sm leading-6 text-muted">
-          Live desk stats, two simple packages, and a direct inquiry. No checkout on
+          Live site stats, two simple packages, and a direct inquiry. No checkout on
           this page.
         </p>
       </div>

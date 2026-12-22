@@ -1,6 +1,6 @@
-# Flip Deal Desk
+# Start up houses
 
-Mobile-first fix-and-flip desk: deal calculator, sourced rehab costs, hard money lenders, real flip breakdowns, and markets & timing.
+Mobile-first fix-and-flip site: deal calculator, sourced rehab costs, hard money lenders, real flip breakdowns, and markets & timing.
 
 ## Setup
 

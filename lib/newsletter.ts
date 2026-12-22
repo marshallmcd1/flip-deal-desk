@@ -1,4 +1,4 @@
-import { siteUrl } from "@/lib/site";
+import { SITE_NAME, siteUrl } from "@/lib/site";
 
 export type NewsletterPick = {
   title: string;
@@ -39,7 +39,7 @@ export function buildWeeklyNewsletterHtml(options: {
 
   const sponsorLine = sponsor
     ? `<p style="margin:24px 0 0;color:#5c564c;font-size:13px;">Sponsored by <a href="${escapeHtml(sponsor.href.startsWith("http") ? sponsor.href : `${base}${sponsor.href}`)}" style="color:#1f4d3a;font-weight:700;">${escapeHtml(sponsor.name)}</a></p>`
-    : `<p style="margin:24px 0 0;color:#5c564c;font-size:13px;">Sponsored by Flip Deal Desk partners</p>`;
+    : `<p style="margin:24px 0 0;color:#5c564c;font-size:13px;">Sponsored by ${SITE_NAME} partners</p>`;
 
   return `<!DOCTYPE html>
 <html lang="en">
@@ -50,7 +50,7 @@ export function buildWeeklyNewsletterHtml(options: {
           <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="max-width:560px;background:#ffffff;border:1px solid #e7e1d6;padding:28px 24px;">
             <tr>
               <td>
-                <p style="margin:0 0 6px;font-size:12px;letter-spacing:0.14em;text-transform:uppercase;color:#1f4d3a;font-family:Arial,sans-serif;">Flip Deal Desk</p>
+                <p style="margin:0 0 6px;font-size:12px;letter-spacing:0.14em;text-transform:uppercase;color:#1f4d3a;font-family:Arial,sans-serif;">${SITE_NAME}</p>
                 <h1 style="margin:0 0 8px;font-size:26px;line-height:1.2;">Five picks for ${escapeHtml(weekOf)}</h1>
                 <p style="margin:0 0 18px;color:#5c564c;font-size:15px;line-height:1.5;font-family:Arial,sans-serif;">Sourced lenders, rehab benchmarks, and real flip math. One line each.</p>
                 <table role="presentation" width="100%" cellspacing="0" cellpadding="0">${pickRows}</table>

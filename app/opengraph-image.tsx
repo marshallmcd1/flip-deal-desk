@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "Flip Deal Desk — fix-and-flip calculator, rehab costs, lenders";
+export const alt = "Start up houses — fix-and-flip calculator, rehab costs, lenders";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -29,7 +29,7 @@ export default function OpenGraphImage() {
             fontWeight: 700,
           }}
         >
-          Flip Deal Desk
+          Start up houses
         </div>
         <div style={{ display: "flex", flexDirection: "column", gap: 16 }}>
           <div style={{ fontSize: 64, lineHeight: 1.1, fontWeight: 700 }}>

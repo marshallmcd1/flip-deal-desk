@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { SITE_NAME } from "@/lib/site";
 
 const LINKS = [
   { href: "/", label: "Calculator" },
@@ -16,7 +17,7 @@ export function Header() {
       <div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-3 sm:flex-row sm:items-center sm:justify-between">
         <Link href="/" className="flex items-baseline gap-2">
           <span className="serif text-xl font-semibold tracking-tight">
-            Flip Deal Desk
+            {SITE_NAME}
           </span>
           <span className="hidden text-xs uppercase tracking-[0.16em] text-muted sm:inline">
             Sourced flip math

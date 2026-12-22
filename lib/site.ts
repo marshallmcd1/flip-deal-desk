@@ -1,6 +1,6 @@
-export const SITE_NAME = "Flip Deal Desk";
+export const SITE_NAME = "Start up houses";
 export const SITE_TAGLINE =
-  "Fix-and-flip math, sourced rehab costs, and hard money lenders in one desk.";
+  "Fix-and-flip math, sourced rehab costs, and hard money lenders in one place.";
 
 export function siteUrl() {
   return (
@@ -11,8 +11,8 @@ export function siteUrl() {
 
 export const HOUSE_SPONSOR = {
   slug: "advertise",
-  name: "Flip Deal Desk",
-  tagline: "Reach active flippers — sponsor this week's desk",
+  name: "Start up houses",
+  tagline: "Reach active flippers — sponsor this week's site",
   targetUrl: "/sponsor",
   active: true,
   weekStart: null,
