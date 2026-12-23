@@ -108,3 +108,30 @@ button {
   border: 1px solid var(--line);
   border-radius: 16px;
 }
+
+.nav-scroll {
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  scroll-behavior: smooth;
+}
+
+.nav-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.nav-scroll-wrap::after {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 2rem;
+  background: linear-gradient(to right, transparent, var(--card));
+}
+
+@media (min-width: 640px) {
+  .nav-scroll-wrap::after {
+    display: none;
+  }
+}

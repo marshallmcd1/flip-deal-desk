@@ -14,8 +14,8 @@ const LINKS = [
 export function Header() {
   return (
     <header className="border-b border-line bg-card/90 backdrop-blur">
-      <div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-3 sm:flex-row sm:items-center sm:justify-between">
-        <Link href="/" className="flex items-baseline gap-2">
+      <div className="mx-auto flex max-w-6xl flex-col gap-2 px-4 py-3 sm:flex-row sm:items-center sm:justify-between sm:gap-4">
+        <Link href="/" className="flex shrink-0 items-baseline gap-2">
           <span className="serif text-xl font-semibold tracking-tight">
             {SITE_NAME}
           </span>
@@ -23,17 +23,19 @@ export function Header() {
             Sourced flip math
           </span>
         </Link>
-        <nav className="flex flex-wrap gap-1">
-          {LINKS.map((link) => (
-            <Link
-              key={link.href}
-              href={link.href}
-              className="tap inline-flex items-center rounded-full px-3 text-sm font-medium text-ink hover:bg-paper"
-            >
-              {link.label}
-            </Link>
-          ))}
-        </nav>
+        <div className="nav-scroll-wrap relative min-w-0 flex-1 sm:flex-none">
+          <nav className="nav-scroll flex flex-nowrap gap-1 overflow-x-auto whitespace-nowrap pb-0.5">
+            {LINKS.map((link) => (
+              <Link
+                key={link.href}
+                href={link.href}
+                className="tap inline-flex shrink-0 items-center rounded-full px-3 text-sm font-medium text-ink hover:bg-paper"
+              >
+                {link.label}
+              </Link>
+            ))}
+          </nav>
+        </div>
       </div>
     </header>
   );
