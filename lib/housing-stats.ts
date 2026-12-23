@@ -4,6 +4,7 @@ import type {
   HousingStats,
 } from "@/lib/housing-stats-types";
 import { marketsData } from "@/lib/markets";
+import { recommendBuilds } from "@/lib/recommended-builds";
 import { STATE_FIPS, STATE_NAMES } from "@/lib/states";
 
 export type { HousingStats };
@@ -13,10 +14,23 @@ type AcsRow = {
   yearBuilt: number | null;
   units: number | null;
   vacant: number | null;
+  occupied: number | null;
+  owner: number | null;
+  renter: number | null;
+  bedrooms: number | null;
+  oneBed: number | null;
+  twoBed: number | null;
+  threeBed: number | null;
+  fourBed: number | null;
+  fiveBed: number | null;
+  heatTotal: number | null;
+  utilityGas: number | null;
+  electricHeat: number | null;
+  fuelOil: number | null;
 };
 
 const CENSUS_SOURCE =
-  "US Census Bureau ACS 2024 5-Year table-based summary files B25077, B25035, B25002";
+  "US Census Bureau ACS 2024 5-Year table-based summary files B25077, B25035, B25002, B25003, B25041, B25040";
 const AGE_NOTE =
   "Older housing stock typically means more value-add rehab inventory.";
 const RDC_STATE_URL =
@@ -114,6 +128,11 @@ export async function getHousingStats(input: {
     attomFlipDaysUrl: marketsData.nationalBenchmark.sourceUrl,
     censusSource: CENSUS_SOURCE,
     ageNote: AGE_NOTE,
+    recommendedBuilds: recommendBuilds({
+      stateAbbr: input.stateAbbr,
+      placeLabel: local?.geographyName ?? state.geographyName,
+      profile: local ?? state,
+    }),
   };
 }
 
@@ -148,7 +167,36 @@ function toGeoCensus(
         : null,
     housingUnits: row?.units ?? null,
     vacantUnits: row?.vacant ?? null,
+    ownerOccupiedPct: pct(row?.owner, row?.occupied),
+    renterOccupiedPct: pct(row?.renter, row?.occupied),
+    threePlusBedroomPct: pct(
+      sum(row?.threeBed, row?.fourBed, row?.fiveBed),
+      row?.bedrooms,
+    ),
+    oneTwoBedroomPct: pct(sum(row?.oneBed, row?.twoBed), row?.bedrooms),
+    utilityGasHeatPct: pct(row?.utilityGas, row?.heatTotal),
+    electricHeatPct: pct(row?.electricHeat, row?.heatTotal),
+    fuelOilHeatPct: pct(row?.fuelOil, row?.heatTotal),
+    otherHeatPct: pct(
+      row?.heatTotal != null &&
+        row.utilityGas != null &&
+        row.electricHeat != null &&
+        row.fuelOil != null
+        ? row.heatTotal - row.utilityGas - row.electricHeat - row.fuelOil
+        : null,
+      row?.heatTotal,
+    ),
   };
+}
+
+function pct(part: number | null | undefined, whole: number | null | undefined) {
+  if (part == null || !whole) return null;
+  return Number(((part / whole) * 100).toFixed(1));
+}
+
+function sum(...values: Array<number | null | undefined>) {
+  if (values.some((value) => value == null)) return null;
+  return values.reduce<number>((total, value) => total + (value ?? 0), 0);
 }
 
 function toDomStat(
@@ -221,23 +269,88 @@ async function loadAcs() {
 }
 
 async function downloadAcs() {
-  const [homes, years, occupancy] = await Promise.all([
+  const [homes, years, occupancy, tenure, bedrooms, heat] = await Promise.all([
     fetchSummaryColumn("b25077", "B25077_E001"),
     fetchSummaryColumn("b25035", "B25035_E001"),
     fetchOccupancy(),
+    fetchSummaryColumns("b25003", ["B25003_E001", "B25003_E002", "B25003_E003"]),
+    fetchSummaryColumns("b25041", [
+      "B25041_E001",
+      "B25041_E003",
+      "B25041_E004",
+      "B25041_E005",
+      "B25041_E006",
+      "B25041_E007",
+    ]),
+    fetchSummaryColumns("b25040", [
+      "B25040_E001",
+      "B25040_E002",
+      "B25040_E004",
+      "B25040_E005",
+    ]),
   ]);
   const merged = new Map<string, AcsRow>();
-  const ids = new Set([...homes.keys(), ...years.keys(), ...occupancy.keys()]);
+  const ids = new Set([
+    ...homes.keys(),
+    ...years.keys(),
+    ...occupancy.keys(),
+    ...tenure.keys(),
+    ...bedrooms.keys(),
+    ...heat.keys(),
+  ]);
   for (const id of ids) {
     const occ = occupancy.get(id);
+    const ten = tenure.get(id);
+    const bed = bedrooms.get(id);
+    const fuel = heat.get(id);
     merged.set(id, {
       home: homes.get(id) ?? null,
       yearBuilt: years.get(id) ?? null,
       units: occ?.units ?? null,
       vacant: occ?.vacant ?? null,
+      occupied: ten?.B25003_E001 ?? null,
+      owner: ten?.B25003_E002 ?? null,
+      renter: ten?.B25003_E003 ?? null,
+      bedrooms: bed?.B25041_E001 ?? null,
+      oneBed: bed?.B25041_E003 ?? null,
+      twoBed: bed?.B25041_E004 ?? null,
+      threeBed: bed?.B25041_E005 ?? null,
+      fourBed: bed?.B25041_E006 ?? null,
+      fiveBed: bed?.B25041_E007 ?? null,
+      heatTotal: fuel?.B25040_E001 ?? null,
+      utilityGas: fuel?.B25040_E002 ?? null,
+      electricHeat: fuel?.B25040_E004 ?? null,
+      fuelOil: fuel?.B25040_E005 ?? null,
     });
   }
   return merged;
+}
+
+async function fetchSummaryColumns(table: string, columns: string[]) {
+  const text = await fetchSummary(table);
+  const lines = text.split(/\r?\n/);
+  const header = lines[0].split("|");
+  const geoIdx = header.indexOf("GEO_ID");
+  const indexes = columns.map((column) => header.indexOf(column));
+  const map = new Map<string, Record<string, number>>();
+  for (const line of lines.slice(1)) {
+    if (!line) continue;
+    const cols = line.split("|");
+    const geo = cols[geoIdx];
+    if (!geo) continue;
+    const row: Record<string, number> = {};
+    let ok = true;
+    for (let i = 0; i < columns.length; i += 1) {
+      const value = Number(cols[indexes[i]]);
+      if (!Number.isFinite(value) || value < 0) {
+        ok = false;
+        break;
+      }
+      row[columns[i]] = value;
+    }
+    if (ok && (row[columns[0]] ?? 0) > 0) map.set(geo, row);
+  }
+  return map;
 }
 
 async function fetchSummaryColumn(table: string, column: string) {

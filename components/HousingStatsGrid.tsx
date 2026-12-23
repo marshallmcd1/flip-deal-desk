@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { RecommendedBuilds } from "@/components/RecommendedBuilds";
 import { money } from "@/lib/format";
 import type { HousingStats } from "@/lib/housing-stats-types";
 
@@ -95,6 +96,9 @@ export function HousingStatsGrid({ stats }: { stats: HousingStats }) {
           ) : null}
         </article>
       </div>
+      {stats.recommendedBuilds ? (
+        <RecommendedBuilds data={stats.recommendedBuilds} />
+      ) : null}
     </section>
   );
 }
