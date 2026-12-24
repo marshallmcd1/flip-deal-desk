@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { SITE_NAME } from "@/lib/site";
 
@@ -16,7 +17,15 @@ export function Header() {
   return (
     <header className="border-b border-line bg-card/90 backdrop-blur">
       <div className="mx-auto flex max-w-6xl flex-col gap-2 px-4 py-3 sm:flex-row sm:items-center sm:justify-between sm:gap-4">
-        <Link href="/" className="flex shrink-0 items-baseline gap-2">
+        <Link href="/" className="flex shrink-0 items-center gap-2">
+          <Image
+            src="/logo-s.png"
+            alt=""
+            width={28}
+            height={28}
+            className="h-7 w-7 rounded-md"
+            priority
+          />
           <span className="serif text-xl font-semibold tracking-tight">
             {SITE_NAME}
           </span>
