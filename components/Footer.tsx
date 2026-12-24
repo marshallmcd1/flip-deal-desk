@@ -16,6 +16,9 @@ export function Footer() {
             <Link href="/markets" className="underline-offset-2 hover:underline">
               Markets & timing
             </Link>
+            <Link href="/contractors" className="underline-offset-2 hover:underline">
+              Local contractors
+            </Link>
             <Link href="/rehab-costs" className="underline-offset-2 hover:underline">
               Rehab costs
             </Link>

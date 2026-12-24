@@ -16,7 +16,9 @@ export default function SubmitPage() {
       <h1 className="serif mt-1 text-3xl sm:text-4xl">Add a sourced figure</h1>
       <p className="mt-2 text-sm leading-6 text-muted">
         Flippers and lenders can send a breakdown, rehab benchmark, or rate update.
-        Every submission goes to a review queue before it is published.
+        To recommend a local contractor you have used, choose a flip breakdown and
+        put the business name, city, and trade in the notes. Every submission goes
+        to a review queue before it is published.
       </p>
       <div className="mt-6">
         <SubmitForm />

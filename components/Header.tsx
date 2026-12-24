@@ -4,6 +4,7 @@ import { SITE_NAME } from "@/lib/site";
 const LINKS = [
   { href: "/", label: "Calculator" },
   { href: "/markets", label: "Markets" },
+  { href: "/contractors", label: "Contractors" },
   { href: "/rehab-costs", label: "Rehab Costs" },
   { href: "/lenders", label: "Lenders" },
   { href: "/flips", label: "Flips" },

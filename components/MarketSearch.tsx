@@ -151,6 +151,14 @@ function LocalMarketCard({ result }: { result: MarketLookupResult }) {
           {result.publishedMetro.reportPeriod}).
         </p>
       ) : null}
+      <div className="mt-4">
+        <Link
+          className="btn btn-primary w-full"
+          href={`/contractors?q=${encodeURIComponent(`${result.city}, ${result.stateAbbr}`)}`}
+        >
+          Find Local Contractors & Suppliers in {result.city}
+        </Link>
+      </div>
       {result.housingStats ? <HousingStatsGrid stats={result.housingStats} /> : null}
       <div className="mt-4 grid gap-2 sm:grid-cols-3">
         <a className="btn btn-ghost w-full" href={result.zillowUrl} target="_blank" rel="noreferrer">
